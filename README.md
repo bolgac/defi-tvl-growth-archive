@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Open, normalized historical snapshots of DeFi total value locked (TVL) across chains and protocols — collected from DefiLlama's free public APIs.</strong><br/>
-  Deterministic JSON / minified JSON / CSV datasets for <strong>12 major chains</strong> (Ethereum, Solana, Arbitrum, Base, Sui, BSC, Avalanche, Polygon, Optimism, Tron, Hyperliquid, Aptos) and the <strong>top 100 protocols by TVL</strong> — refreshed hourly, plus a <em>self-contained</em> zero-dependency CLI you can run yourself.
+  Deterministic JSON / minified JSON / CSV datasets for <strong>12 major chains</strong> (Ethereum, Solana, Arbitrum, Base, Sui, BSC, Avalanche, Polygon, Optimism, Tron, Hyperliquid, Aptos) and the <strong>top 100 protocols by TVL</strong> — refreshed daily, plus a <em>self-contained</em> zero-dependency CLI you can run yourself.
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
   <a href="https://github.com/bolgac/defi-tvl-growth-archive/commits/main">
     <img alt="Last Commit" src="https://img.shields.io/github/last-commit/bolgac/defi-tvl-growth-archive?style=for-the-badge&logo=git">
   </a>
-  <img alt="Automated Sync" src="https://img.shields.io/badge/sync-hourly%20automated-brightgreen?style=for-the-badge&logo=githubactions">
+  <img alt="Automated Sync" src="https://img.shields.io/badge/sync-daily%20automated-brightgreen?style=for-the-badge&logo=githubactions">
   <img alt="Zero Runtime Dependencies" src="https://img.shields.io/badge/runtime%20deps-zero-blueviolet?style=for-the-badge&logo=python">
   <img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-blue?style=for-the-badge&logo=python">
   <img alt="Schema Version" src="https://img.shields.io/badge/schema-v1.0.0-informational?style=for-the-badge">
