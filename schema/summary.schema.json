@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bolgac/defi-tvl-growth-archive/schema/summary.schema.json",
+  "title": "Capital Rotation Summary",
+  "type": "object",
+  "required": ["updated_at", "date", "total_defi_tvl_usd",
+               "top_inflows_1d_chains", "top_outflows_1d_chains",
+               "top_inflows_7d_chains", "top_outflows_7d_chains",
+               "top_inflows_1d_protocols", "top_outflows_1d_protocols",
+               "top_inflows_7d_protocols", "top_outflows_7d_protocols",
+               "category_breakdown"],
+  "additionalProperties": false,
+  "properties": {
+    "updated_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "total_defi_tvl_usd": { "type": "number", "minimum": 0 },
+    "top_inflows_1d_chains": { "type": "array", "items": { "type": "object" } },
+    "top_outflows_1d_chains": { "type": "array", "items": { "type": "object" } },
+    "top_inflows_7d_chains": { "type": "array", "items": { "type": "object" } },
+    "top_outflows_7d_chains": { "type": "array", "items": { "type": "object" } },
+    "top_inflows_1d_protocols": { "type": "array", "items": { "type": "object" } },
+    "top_outflows_1d_protocols": { "type": "array", "items": { "type": "object" } },
+    "top_inflows_7d_protocols": { "type": "array", "items": { "type": "object" } },
+    "top_outflows_7d_protocols": { "type": "array", "items": { "type": "object" } },
+    "category_breakdown": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["category", "tvl_usd", "dominance_pct", "change_1d_pct"],
+        "properties": {
+          "category": { "type": "string" },
+          "tvl_usd": { "type": "number", "minimum": 0 },
+          "dominance_pct": { "type": "number" },
+          "change_1d_pct": { "type": ["number", "null"] }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defi-tvl-growth-archive"
+version = "1.0.0"
+description = "Automated DeFi TVL & protocol growth archive with zero dependencies."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "bolgac" }]
+keywords = ["defi", "tvl", "dataset", "defillama", "crypto"]
+dependencies = []
+
+[project.scripts]
+defi-tvl = "defi_tvl_archive.cli:main"
+defi-tvl-sync = "defi_tvl_archive.sync:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

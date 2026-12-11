@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# defi-tvl-growth-archive — ZERO runtime dependencies.
+# ---------------------------------------------------------------------------
+# This package intentionally ships with `dependencies = []` in pyproject.toml.
+# All production code uses ONLY the Python 3.11+ standard library:
+#   urllib.request, json, csv, decimal, datetime, argparse,
+#   dataclasses, pathlib, re, typing
+#
+# There is nothing to install for library or CLI use. `pip install .` will
+# produce a working `defi-tvl` / `defi-tvl-sync` pair on a clean interpreter.
+#
+# Tests use only the stdlib `unittest` module. No test runner needs installing.
+#
+# Usage:
+#   pip install -e .
+#   python -m unittest discover -s tests -v
+# ---------------------------------------------------------------------------
