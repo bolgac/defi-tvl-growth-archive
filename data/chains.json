@@ -1,7 +1,140 @@
 {
-  "updated_at": "1970-01-01T00:00:00Z",
-  "date": "1970-01-01",
-  "total_defi_tvl_usd": 0.0,
-  "count": 0,
-  "chains": []
+  "chains": [
+    {
+      "chain": "ethereum",
+      "change_1d_pct": -3.161297,
+      "change_7d_pct": -8.780144,
+      "date": "2026-12-11",
+      "delta_1d_usd": -1041839341.42,
+      "delta_7d_usd": -3071826824.42,
+      "dominance_pct": 54.2444,
+      "name": "Ethereum",
+      "tvl_usd": 31914235676.58,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "solana",
+      "change_1d_pct": -5.911351,
+      "change_7d_pct": -10.811635,
+      "date": "2026-12-11",
+      "delta_1d_usd": -251609491.38,
+      "delta_7d_usd": -485468040.38,
+      "dominance_pct": 6.806877,
+      "name": "Solana",
+      "tvl_usd": 4004769002.62,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "base",
+      "change_1d_pct": 1.01659,
+      "change_7d_pct": -8.854893,
+      "date": "2026-12-11",
+      "delta_1d_usd": 38919609.95,
+      "delta_7d_usd": -375720855.05,
+      "dominance_pct": 6.573336,
+      "name": "Base",
+      "tvl_usd": 3867366620.95,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "tron",
+      "change_1d_pct": -0.231074,
+      "change_7d_pct": -5.064546,
+      "date": "2026-12-11",
+      "delta_1d_usd": -8896915.72,
+      "delta_7d_usd": -204924985.72,
+      "dominance_pct": 6.5291,
+      "name": "Tron",
+      "tvl_usd": 3841341066.28,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "bsc",
+      "change_1d_pct": -1.279147,
+      "change_7d_pct": -9.066805,
+      "date": "2026-12-11",
+      "delta_1d_usd": -46859337.23,
+      "delta_7d_usd": -360592356.23,
+      "dominance_pct": 6.146886,
+      "name": "BSC",
+      "tvl_usd": 3616468350.77,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "arbitrum",
+      "change_1d_pct": -2.821434,
+      "change_7d_pct": -7.225411,
+      "date": "2026-12-11",
+      "delta_1d_usd": -30526060.02,
+      "delta_7d_usd": -81885093.02,
+      "dominance_pct": 1.787071,
+      "name": "Arbitrum",
+      "tvl_usd": 1051408130.98,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "polygon",
+      "change_1d_pct": -2.508667,
+      "change_7d_pct": 4.496164,
+      "date": "2026-12-11",
+      "delta_1d_usd": -15238488.34,
+      "delta_7d_usd": 25480424.66,
+      "dominance_pct": 1.00655,
+      "name": "Polygon",
+      "tvl_usd": 592195154.66,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "avalanche",
+      "change_1d_pct": -2.149178,
+      "change_7d_pct": -0.924941,
+      "date": "2026-12-11",
+      "delta_1d_usd": -8846012.54,
+      "delta_7d_usd": -3760013.54,
+      "dominance_pct": 0.684558,
+      "name": "Avalanche",
+      "tvl_usd": 402753869.46,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "sui",
+      "change_1d_pct": 1.495713,
+      "change_7d_pct": -6.896394,
+      "date": "2026-12-11",
+      "delta_1d_usd": 4913263.68,
+      "delta_7d_usd": -24695906.32,
+      "dominance_pct": 0.566683,
+      "name": "Sui",
+      "tvl_usd": 333402934.68,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "aptos",
+      "change_1d_pct": -15.425623,
+      "change_7d_pct": -26.998258,
+      "date": "2026-12-11",
+      "delta_1d_usd": -4951978.45,
+      "delta_7d_usd": -10041009.45,
+      "dominance_pct": 0.046147,
+      "name": "Aptos",
+      "tvl_usd": 27150313.55,
+      "updated_at": "2026-12-11T19:51:21Z"
+    },
+    {
+      "chain": "optimism",
+      "change_1d_pct": -100.0,
+      "change_7d_pct": -100.0,
+      "date": "2026-12-11",
+      "delta_1d_usd": -367443522.0,
+      "delta_7d_usd": -382378460.0,
+      "dominance_pct": 0.0,
+      "name": "Optimism",
+      "tvl_usd": 0.0,
+      "updated_at": "2026-12-11T19:51:21Z"
+    }
+  ],
+  "count": 11,
+  "date": "2026-12-11",
+  "total_defi_tvl_usd": 58834157823.7,
+  "updated_at": "2026-12-11T19:51:35Z"
 }
