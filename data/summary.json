@@ -2,222 +2,222 @@
   "category_breakdown": [
     {
       "category": "Lending",
-      "change_1d_pct": 0.91386,
-      "dominance_pct": 61.581189,
-      "tvl_usd": 36619985921.71
+      "change_1d_pct": 0.643837,
+      "dominance_pct": 61.857429,
+      "tvl_usd": 36881902479.53
     },
     {
       "category": "Bridge",
-      "change_1d_pct": 0.985848,
-      "dominance_pct": 59.954421,
-      "tvl_usd": 35652608532.16
+      "change_1d_pct": 0.261878,
+      "dominance_pct": 59.955428,
+      "tvl_usd": 35747852436.97
     },
     {
       "category": "Liquid Staking",
-      "change_1d_pct": 1.280843,
-      "dominance_pct": 51.59108,
-      "tvl_usd": 30679249007.58
+      "change_1d_pct": 1.052524,
+      "dominance_pct": 51.951882,
+      "tvl_usd": 30975814100.6
     },
     {
       "category": "Staking Pool",
-      "change_1d_pct": 1.304884,
-      "dominance_pct": 14.212703,
-      "tvl_usd": 8451752992.94
+      "change_1d_pct": 0.667342,
+      "dominance_pct": 14.261608,
+      "tvl_usd": 8503347540.26
     },
     {
       "category": "Canonical Bridge",
-      "change_1d_pct": 0.149065,
-      "dominance_pct": 13.035949,
-      "tvl_usd": 7751981979.71
+      "change_1d_pct": 1.620356,
+      "dominance_pct": 13.209044,
+      "tvl_usd": 7875766247.87
     },
     {
       "category": "Dexs",
-      "change_1d_pct": 0.958123,
-      "dominance_pct": 11.52046,
-      "tvl_usd": 6850778156.62
+      "change_1d_pct": 0.338463,
+      "dominance_pct": 11.51596,
+      "tvl_usd": 6866281545.06
     },
     {
       "category": "Risk Curators",
-      "change_1d_pct": -0.606355,
-      "dominance_pct": 11.391769,
-      "tvl_usd": 6774251066.77
+      "change_1d_pct": 0.152103,
+      "dominance_pct": 11.368668,
+      "tvl_usd": 6778459831.2
     },
     {
       "category": "Basis Trading",
-      "change_1d_pct": 0.92475,
-      "dominance_pct": 10.331865,
-      "tvl_usd": 6143966221.73
+      "change_1d_pct": 0.193832,
+      "dominance_pct": 10.315689,
+      "tvl_usd": 6150631397.0
     },
     {
       "category": "Onchain Capital Allocator",
-      "change_1d_pct": -0.771296,
-      "dominance_pct": 8.883249,
-      "tvl_usd": 5282529566.71
+      "change_1d_pct": 0.314802,
+      "dominance_pct": 8.8829,
+      "tvl_usd": 5296344187.55
     },
     {
       "category": "CDP",
-      "change_1d_pct": 3.497047,
-      "dominance_pct": 8.346557,
-      "tvl_usd": 4963379394.59
+      "change_1d_pct": 0.708294,
+      "dominance_pct": 8.378129,
+      "tvl_usd": 4995379410.18
     },
     {
       "category": "Restaking",
-      "change_1d_pct": -2.157514,
-      "dominance_pct": 5.36879,
-      "tvl_usd": 3192614926.88
+      "change_1d_pct": -2.109776,
+      "dominance_pct": 5.229895,
+      "tvl_usd": 3118275243.44
     },
     {
       "category": "Yield",
-      "change_1d_pct": 0.115176,
-      "dominance_pct": 3.700307,
-      "tvl_usd": 2200431697.03
+      "change_1d_pct": -0.420307,
+      "dominance_pct": 3.678552,
+      "tvl_usd": 2193301479.59
     },
     {
       "category": "RWA",
-      "change_1d_pct": -2.794052,
-      "dominance_pct": 1.679858,
-      "tvl_usd": 998947395.25
+      "change_1d_pct": -0.350934,
+      "dominance_pct": 1.669548,
+      "tvl_usd": 995452184.9
     },
     {
       "category": "Derivatives",
-      "change_1d_pct": 1.830133,
-      "dominance_pct": 0.86012,
-      "tvl_usd": 511480688.73
+      "change_1d_pct": 0.815828,
+      "dominance_pct": 0.864841,
+      "tvl_usd": 515653492.78
     },
     {
       "category": "Liquid Restaking",
-      "change_1d_pct": 0.982346,
-      "dominance_pct": 0.761307,
-      "tvl_usd": 452720028.85
-    },
-    {
-      "category": "Privacy",
-      "change_1d_pct": 1.012394,
-      "dominance_pct": 0.712101,
-      "tvl_usd": 423459212.62
+      "change_1d_pct": 0.767117,
+      "dominance_pct": 0.765116,
+      "tvl_usd": 456192920.71
     },
     {
       "category": "CDP Manager",
-      "change_1d_pct": 1.331334,
-      "dominance_pct": 0.700162,
-      "tvl_usd": 416359466.88
+      "change_1d_pct": 1.584345,
+      "dominance_pct": 0.709372,
+      "tvl_usd": 422956038.75
     },
     {
-      "category": "Stablecoin Issuer",
-      "change_1d_pct": -0.077379,
-      "dominance_pct": 0.482529,
-      "tvl_usd": 286941500.12
+      "category": "Privacy",
+      "change_1d_pct": -1.079426,
+      "dominance_pct": 0.704353,
+      "tvl_usd": 419963845.52
     },
     {
       "category": "Prediction Market",
-      "change_1d_pct": 0.390855,
-      "dominance_pct": 0.477408,
-      "tvl_usd": 283896336.9
+      "change_1d_pct": 3.99775,
+      "dominance_pct": 0.493085,
+      "tvl_usd": 293996970.1
+    },
+    {
+      "category": "Stablecoin Issuer",
+      "change_1d_pct": 0.394111,
+      "dominance_pct": 0.48316,
+      "tvl_usd": 288079573.43
     },
     {
       "category": "Yield Aggregator",
-      "change_1d_pct": 2.763278,
-      "dominance_pct": 0.424825,
-      "tvl_usd": 252627152.28
+      "change_1d_pct": 0.768994,
+      "dominance_pct": 0.426958,
+      "tvl_usd": 254569838.85
     },
     {
       "category": "Restaked BTC",
-      "change_1d_pct": 3.686604,
-      "dominance_pct": 0.399332,
-      "tvl_usd": 237467264.85
+      "change_1d_pct": 0.092654,
+      "dominance_pct": 0.396349,
+      "tvl_usd": 236319461.64
     },
     {
       "category": "Crypto Card Issuer",
-      "change_1d_pct": 0.596253,
-      "dominance_pct": 0.372746,
-      "tvl_usd": 221657863.86
+      "change_1d_pct": 0.419994,
+      "dominance_pct": 0.373547,
+      "tvl_usd": 222723822.33
     }
   ],
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "top_inflows_1d_chains": [
     {
       "chain": "ethereum",
-      "change_1d_pct": 0.469624,
-      "change_7d_pct": 1.938351,
-      "date": "2026-12-12",
-      "delta_1d_usd": 150756074.17,
-      "delta_7d_usd": 613272932.17,
-      "dominance_pct": 54.236149,
+      "change_1d_pct": 0.881278,
+      "change_7d_pct": 5.641895,
+      "date": "2026-12-13",
+      "delta_1d_usd": 282697624.96,
+      "delta_7d_usd": 1728258614.96,
+      "dominance_pct": 54.274831,
       "name": "Ethereum",
-      "tvl_usd": 32252170571.17,
-      "updated_at": "2026-12-12T20:28:57Z"
+      "tvl_usd": 32360850638.96,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "chain": "base",
-      "change_1d_pct": 3.425431,
-      "change_7d_pct": 5.665358,
-      "date": "2026-12-12",
-      "delta_1d_usd": 127824615.77,
-      "delta_7d_usd": 206928998.77,
-      "dominance_pct": 6.490177,
+      "change_1d_pct": 1.557167,
+      "change_7d_pct": 9.025976,
+      "date": "2026-12-13",
+      "delta_1d_usd": 59379200.13,
+      "delta_7d_usd": 320607774.13,
+      "dominance_pct": 6.495138,
       "name": "Base",
-      "tvl_usd": 3859460683.77,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "tron",
-      "change_1d_pct": 1.800785,
-      "change_7d_pct": 2.880451,
-      "date": "2026-12-12",
-      "delta_1d_usd": 68898535.39,
-      "delta_7d_usd": 109050311.39,
-      "dominance_pct": 6.549818,
-      "name": "Tron",
-      "tvl_usd": 3894926891.39,
-      "updated_at": "2026-12-12T20:28:57Z"
+      "tvl_usd": 3872664158.13,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "chain": "solana",
-      "change_1d_pct": 0.349709,
-      "change_7d_pct": 1.006438,
-      "date": "2026-12-12",
-      "delta_1d_usd": 14087709.28,
-      "delta_7d_usd": 40279781.28,
-      "dominance_pct": 6.797969,
+      "change_1d_pct": 1.159676,
+      "change_7d_pct": 0.230997,
+      "date": "2026-12-13",
+      "delta_1d_usd": 46368148.33,
+      "delta_7d_usd": 9321682.33,
+      "dominance_pct": 6.783739,
       "name": "Solana",
-      "tvl_usd": 4042493211.28,
-      "updated_at": "2026-12-12T20:28:57Z"
+      "tvl_usd": 4044739419.33,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "chain": "polygon",
+      "change_1d_pct": 1.832781,
+      "change_7d_pct": 12.642106,
+      "date": "2026-12-13",
+      "delta_1d_usd": 10868890.24,
+      "delta_7d_usd": 67776756.24,
+      "dominance_pct": 1.01284,
+      "name": "Polygon",
+      "tvl_usd": 603895954.24,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "chain": "arbitrum",
-      "change_1d_pct": 1.046284,
-      "change_7d_pct": 3.064002,
-      "date": "2026-12-12",
-      "delta_1d_usd": 11022256.36,
-      "delta_7d_usd": 31646334.36,
-      "dominance_pct": 1.790075,
+      "change_1d_pct": 0.793305,
+      "change_7d_pct": 6.900328,
+      "date": "2026-12-13",
+      "delta_1d_usd": 8432513.34,
+      "delta_7d_usd": 69157447.34,
+      "dominance_pct": 1.796912,
       "name": "Arbitrum",
-      "tvl_usd": 1064489547.36,
-      "updated_at": "2026-12-12T20:28:57Z"
+      "tvl_usd": 1071391702.34,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "chain": "bsc",
+      "change_1d_pct": 0.174064,
+      "change_7d_pct": 4.475372,
+      "date": "2026-12-13",
+      "delta_1d_usd": 6335665.12,
+      "delta_7d_usd": 156190421.12,
+      "dominance_pct": 6.1153,
+      "name": "BSC",
+      "tvl_usd": 3646189406.12,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "chain": "sui",
-      "change_1d_pct": 2.919375,
-      "change_7d_pct": 11.857279,
-      "date": "2026-12-12",
-      "delta_1d_usd": 9590347.29,
-      "delta_7d_usd": 35839540.29,
-      "dominance_pct": 0.568554,
+      "change_1d_pct": 1.553606,
+      "change_7d_pct": 17.874224,
+      "date": "2026-12-13",
+      "delta_1d_usd": 5210869.82,
+      "delta_7d_usd": 51650336.82,
+      "dominance_pct": 0.571273,
       "name": "Sui",
-      "tvl_usd": 338097257.29,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "avalanche",
-      "change_1d_pct": 1.157242,
-      "change_7d_pct": 11.539476,
-      "date": "2026-12-12",
-      "delta_1d_usd": 4611346.18,
-      "delta_7d_usd": 41702101.18,
-      "dominance_pct": 0.677845,
-      "name": "Avalanche",
-      "tvl_usd": 403088544.18,
-      "updated_at": "2026-12-12T20:28:57Z"
+      "tvl_usd": 340615819.82,
+      "updated_at": "2026-12-13T20:32:01Z"
     }
   ],
   "top_inflows_1d_protocols": [
@@ -230,17 +230,34 @@
         "moonriver",
         "moonbeam"
       ],
-      "change_1d_pct": 1.214786,
-      "change_7d_pct": 9.748053,
-      "date": "2026-12-12",
-      "delta_1d_usd": 169532386.45,
-      "delta_7d_usd": 1254636850.9,
-      "dominance_pct": 23.753461,
+      "change_1d_pct": 1.129549,
+      "change_7d_pct": 2.164359,
+      "date": "2026-12-13",
+      "delta_1d_usd": 159486936.26,
+      "delta_7d_usd": 302501814.88,
+      "dominance_pct": 23.948408,
       "name": "Lido Liquid Staking",
       "primary_chain": "multi-chain",
       "protocol": "lido-liquid-staking",
-      "tvl_usd": 14125277788.4,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "tvl_usd": 14279009619.47,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Canonical Bridge",
+      "chains": [
+        "ethereum"
+      ],
+      "change_1d_pct": 4.36942,
+      "change_7d_pct": -2.272493,
+      "date": "2026-12-13",
+      "delta_1d_usd": 91307077.59,
+      "delta_7d_usd": -50715362.64,
+      "dominance_pct": 3.657905,
+      "name": "Base Bridge",
+      "primary_chain": "ethereum",
+      "protocol": "base-bridge",
+      "tvl_usd": 2180991083.55,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Lending",
@@ -267,68 +284,17 @@
         "soneium",
         "fantom"
       ],
-      "change_1d_pct": 1.343673,
-      "change_7d_pct": 2.089363,
-      "date": "2026-12-12",
-      "delta_1d_usd": 166040735.83,
-      "delta_7d_usd": 256301552.12,
-      "dominance_pct": 21.059482,
+      "change_1d_pct": 0.708167,
+      "change_7d_pct": 0.202991,
+      "date": "2026-12-13",
+      "delta_1d_usd": 88887252.87,
+      "delta_7d_usd": 25607364.47,
+      "dominance_pct": 21.20055,
       "name": "Aave V3",
       "primary_chain": "multi-chain",
       "protocol": "aave-v3",
-      "tvl_usd": 12523270924.84,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "CDP",
-      "chains": [
-        "ethereum"
-      ],
-      "change_1d_pct": 3.659117,
-      "change_7d_pct": 18.420315,
-      "date": "2026-12-12",
-      "delta_1d_usd": 140549702.44,
-      "delta_7d_usd": 619344119.69,
-      "dominance_pct": 6.695624,
-      "name": "Sky Lending",
-      "primary_chain": "ethereum",
-      "protocol": "sky-lending",
-      "tvl_usd": 3981632598.61,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Bridge",
-      "chains": [
-        "bitcoin"
-      ],
-      "change_1d_pct": 2.027921,
-      "change_7d_pct": 10.33846,
-      "date": "2026-12-12",
-      "delta_1d_usd": 111797177.29,
-      "delta_7d_usd": 527020779.73,
-      "dominance_pct": 9.45864,
-      "name": "WBTC",
-      "primary_chain": "bitcoin",
-      "protocol": "wbtc",
-      "tvl_usd": 5624692897.52,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Staking Pool",
-      "chains": [
-        "ethereum"
-      ],
-      "change_1d_pct": 1.235255,
-      "change_7d_pct": 5.0546,
-      "date": "2026-12-12",
-      "delta_1d_usd": 91157999.81,
-      "delta_7d_usd": 359452628.02,
-      "dominance_pct": 12.563188,
-      "name": "SSV Network",
-      "primary_chain": "ethereum",
-      "protocol": "ssv-network",
-      "tvl_usd": 7470848812.89,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "tvl_usd": 12640626039.23,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Liquid Staking",
@@ -336,215 +302,34 @@
         "ethereum",
         "binance"
       ],
-      "change_1d_pct": 1.211088,
-      "change_7d_pct": 10.092026,
-      "date": "2026-12-12",
-      "delta_1d_usd": 68074244.48,
-      "delta_7d_usd": 521503971.81,
-      "dominance_pct": 9.566763,
+      "change_1d_pct": 1.191504,
+      "change_7d_pct": 2.288907,
+      "date": "2026-12-13",
+      "delta_1d_usd": 67636003.51,
+      "delta_7d_usd": 128536385.38,
+      "dominance_pct": 9.633965,
       "name": "Binance staked ETH",
       "primary_chain": "multi-chain",
       "protocol": "binance-staked-eth",
-      "tvl_usd": 5688989504.56,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Bridge",
-      "chains": [
-        "bitcoin",
-        "ripple",
-        "cardano",
-        "doge",
-        "litecoin"
-      ],
-      "change_1d_pct": 1.940627,
-      "change_7d_pct": 11.179868,
-      "date": "2026-12-12",
-      "delta_1d_usd": 61432302.91,
-      "delta_7d_usd": 324498323.52,
-      "dominance_pct": 5.42665,
-      "name": "Coinbase Bridge",
-      "primary_chain": "multi-chain",
-      "protocol": "coinbase-bridge",
-      "tvl_usd": 3227021984.19,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Bridge",
-      "chains": [
-        "bitcoin"
-      ],
-      "change_1d_pct": 1.860529,
-      "change_7d_pct": 10.148404,
-      "date": "2026-12-12",
-      "delta_1d_usd": 59375575.71,
-      "delta_7d_usd": 299500076.39,
-      "dominance_pct": 5.466474,
-      "name": "Binance Bitcoin",
-      "primary_chain": "bitcoin",
-      "protocol": "binance-bitcoin",
-      "tvl_usd": 3250703912.19,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Basis Trading",
-      "chains": [
-        "ethereum"
-      ],
-      "change_1d_pct": 1.194873,
-      "change_7d_pct": 2.282534,
-      "date": "2026-12-12",
-      "delta_1d_usd": 55866624.76,
-      "delta_7d_usd": 105585713.4,
-      "dominance_pct": 7.956447,
-      "name": "Ethena USDe",
-      "primary_chain": "ethereum",
-      "protocol": "ethena-usde",
-      "tvl_usd": 4731395970.89,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "tvl_usd": 5744159929.81,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Liquid Staking",
       "chains": [
-        "base",
-        "arbitrum",
-        "scroll",
-        "ethereum",
-        "berachain",
-        "optimism"
+        "tron"
       ],
-      "change_1d_pct": 1.492951,
-      "change_7d_pct": 10.573087,
-      "date": "2026-12-12",
-      "delta_1d_usd": 41702980.39,
-      "delta_7d_usd": 271087605.3,
-      "dominance_pct": 4.767461,
-      "name": "ether.fi Stake",
-      "primary_chain": "multi-chain",
-      "protocol": "ether.fi-stake",
-      "tvl_usd": 2835027613.85,
-      "updated_at": "2026-12-12T20:28:58Z"
-    }
-  ],
-  "top_inflows_7d_chains": [
-    {
-      "chain": "ethereum",
-      "change_1d_pct": 0.469624,
-      "change_7d_pct": 1.938351,
-      "date": "2026-12-12",
-      "delta_1d_usd": 150756074.17,
-      "delta_7d_usd": 613272932.17,
-      "dominance_pct": 54.236149,
-      "name": "Ethereum",
-      "tvl_usd": 32252170571.17,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "base",
-      "change_1d_pct": 3.425431,
-      "change_7d_pct": 5.665358,
-      "date": "2026-12-12",
-      "delta_1d_usd": 127824615.77,
-      "delta_7d_usd": 206928998.77,
-      "dominance_pct": 6.490177,
-      "name": "Base",
-      "tvl_usd": 3859460683.77,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "tron",
-      "change_1d_pct": 1.800785,
-      "change_7d_pct": 2.880451,
-      "date": "2026-12-12",
-      "delta_1d_usd": 68898535.39,
-      "delta_7d_usd": 109050311.39,
-      "dominance_pct": 6.549818,
-      "name": "Tron",
-      "tvl_usd": 3894926891.39,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "polygon",
-      "change_1d_pct": -0.596882,
-      "change_7d_pct": 10.103162,
-      "date": "2026-12-12",
-      "delta_1d_usd": -3570012.41,
-      "delta_7d_usd": 54555536.59,
-      "dominance_pct": 0.999796,
-      "name": "Polygon",
-      "tvl_usd": 594540296.59,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "avalanche",
-      "change_1d_pct": 1.157242,
-      "change_7d_pct": 11.539476,
-      "date": "2026-12-12",
-      "delta_1d_usd": 4611346.18,
-      "delta_7d_usd": 41702101.18,
-      "dominance_pct": 0.677845,
-      "name": "Avalanche",
-      "tvl_usd": 403088544.18,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "solana",
-      "change_1d_pct": 0.349709,
-      "change_7d_pct": 1.006438,
-      "date": "2026-12-12",
-      "delta_1d_usd": 14087709.28,
-      "delta_7d_usd": 40279781.28,
-      "dominance_pct": 6.797969,
-      "name": "Solana",
-      "tvl_usd": 4042493211.28,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "sui",
-      "change_1d_pct": 2.919375,
-      "change_7d_pct": 11.857279,
-      "date": "2026-12-12",
-      "delta_1d_usd": 9590347.29,
-      "delta_7d_usd": 35839540.29,
-      "dominance_pct": 0.568554,
-      "name": "Sui",
-      "tvl_usd": 338097257.29,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "arbitrum",
-      "change_1d_pct": 1.046284,
-      "change_7d_pct": 3.064002,
-      "date": "2026-12-12",
-      "delta_1d_usd": 11022256.36,
-      "delta_7d_usd": 31646334.36,
-      "dominance_pct": 1.790075,
-      "name": "Arbitrum",
-      "tvl_usd": 1064489547.36,
-      "updated_at": "2026-12-12T20:28:57Z"
-    }
-  ],
-  "top_inflows_7d_protocols": [
-    {
-      "category": "Liquid Staking",
-      "chains": [
-        "ethereum",
-        "solana",
-        "terra",
-        "moonriver",
-        "moonbeam"
-      ],
-      "change_1d_pct": 1.214786,
-      "change_7d_pct": 9.748053,
-      "date": "2026-12-12",
-      "delta_1d_usd": 169532386.45,
-      "delta_7d_usd": 1254636850.9,
-      "dominance_pct": 23.753461,
-      "name": "Lido Liquid Staking",
-      "primary_chain": "multi-chain",
-      "protocol": "lido-liquid-staking",
-      "tvl_usd": 14125277788.4,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "change_1d_pct": 1.575696,
+      "change_7d_pct": 5.255594,
+      "date": "2026-12-13",
+      "delta_1d_usd": 42465144.54,
+      "delta_7d_usd": 136686843.35,
+      "dominance_pct": 4.591225,
+      "name": "JustLend sTRX",
+      "primary_chain": "tron",
+      "protocol": "justlend-strx",
+      "tvl_usd": 2737474342.56,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Lending",
@@ -556,8 +341,8 @@
         "arc",
         "pharos",
         "arbitrum",
-        "monad",
         "x-layer",
+        "monad",
         "hyperliquid-l1",
         "tempo",
         "flare",
@@ -596,124 +381,262 @@
         "bitlayer",
         "botanix"
       ],
-      "change_1d_pct": 0.304626,
-      "change_7d_pct": 8.244825,
-      "date": "2026-12-12",
-      "delta_1d_usd": 25658062.16,
-      "delta_7d_usd": 643505477.96,
-      "dominance_pct": 14.207179,
+      "change_1d_pct": 0.428452,
+      "change_7d_pct": 6.027384,
+      "date": "2026-12-13",
+      "delta_1d_usd": 36195238.58,
+      "delta_7d_usd": 482299433.11,
+      "dominance_pct": 14.229332,
       "name": "Morpho Blue",
       "primary_chain": "multi-chain",
       "protocol": "morpho-blue",
-      "tvl_usd": 8448467750.94,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "CDP",
-      "chains": [
-        "ethereum"
-      ],
-      "change_1d_pct": 3.659117,
-      "change_7d_pct": 18.420315,
-      "date": "2026-12-12",
-      "delta_1d_usd": 140549702.44,
-      "delta_7d_usd": 619344119.69,
-      "dominance_pct": 6.695624,
-      "name": "Sky Lending",
-      "primary_chain": "ethereum",
-      "protocol": "sky-lending",
-      "tvl_usd": 3981632598.61,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "tvl_usd": 8484103467.83,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Bridge",
       "chains": [
         "bitcoin"
       ],
-      "change_1d_pct": 2.027921,
-      "change_7d_pct": 10.33846,
-      "date": "2026-12-12",
-      "delta_1d_usd": 111797177.29,
-      "delta_7d_usd": 527020779.73,
-      "dominance_pct": 9.45864,
+      "change_1d_pct": 0.623569,
+      "change_7d_pct": 3.45134,
+      "date": "2026-12-13",
+      "delta_1d_usd": 35013406.83,
+      "delta_7d_usd": 188495707.97,
+      "dominance_pct": 9.476072,
       "name": "WBTC",
       "primary_chain": "bitcoin",
       "protocol": "wbtc",
-      "tvl_usd": 5624692897.52,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "tvl_usd": 5650017701.39,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Liquid Staking",
       "chains": [
+        "base",
+        "arbitrum",
+        "optimism",
         "ethereum",
-        "binance"
+        "berachain",
+        "scroll"
       ],
-      "change_1d_pct": 1.211088,
-      "change_7d_pct": 10.092026,
-      "date": "2026-12-12",
-      "delta_1d_usd": 68074244.48,
-      "delta_7d_usd": 521503971.81,
-      "dominance_pct": 9.566763,
-      "name": "Binance staked ETH",
+      "change_1d_pct": 1.224935,
+      "change_7d_pct": 2.293402,
+      "date": "2026-12-13",
+      "delta_1d_usd": 34650979.07,
+      "delta_7d_usd": 64198154.48,
+      "dominance_pct": 4.802512,
+      "name": "ether.fi Stake",
       "primary_chain": "multi-chain",
-      "protocol": "binance-staked-eth",
-      "tvl_usd": 5688989504.56,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "protocol": "ether.fi-stake",
+      "tvl_usd": 2863451867.9,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Staking Pool",
       "chains": [
         "ethereum"
       ],
-      "change_1d_pct": 1.235255,
-      "change_7d_pct": 5.0546,
-      "date": "2026-12-12",
-      "delta_1d_usd": 91157999.81,
-      "delta_7d_usd": 359452628.02,
-      "dominance_pct": 12.563188,
-      "name": "SSV Network",
+      "change_1d_pct": 3.298123,
+      "change_7d_pct": 9.829652,
+      "date": "2026-12-13",
+      "delta_1d_usd": 32193915.37,
+      "delta_7d_usd": 90243924.82,
+      "dominance_pct": 1.691134,
+      "name": "Obol",
       "primary_chain": "ethereum",
-      "protocol": "ssv-network",
-      "tvl_usd": 7470848812.89,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "protocol": "obol",
+      "tvl_usd": 1008322439.08,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
-      "category": "Bridge",
+      "category": "RWA",
       "chains": [
-        "bitcoin",
-        "ripple",
-        "cardano",
-        "doge",
-        "litecoin"
+        "ethereum",
+        "solana"
       ],
-      "change_1d_pct": 1.940627,
-      "change_7d_pct": 11.179868,
-      "date": "2026-12-12",
-      "delta_1d_usd": 61432302.91,
-      "delta_7d_usd": 324498323.52,
-      "dominance_pct": 5.42665,
-      "name": "Coinbase Bridge",
+      "change_1d_pct": 9.416974,
+      "change_7d_pct": 10.26217,
+      "date": "2026-12-13",
+      "delta_1d_usd": 30169690.59,
+      "delta_7d_usd": 32625476.06,
+      "dominance_pct": 0.587926,
+      "name": "Ethena USDtb",
       "primary_chain": "multi-chain",
-      "protocol": "coinbase-bridge",
-      "tvl_usd": 3227021984.19,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "protocol": "ethena-usdtb",
+      "tvl_usd": 350545320.68,
+      "updated_at": "2026-12-13T20:32:01Z"
+    }
+  ],
+  "top_inflows_7d_chains": [
+    {
+      "chain": "ethereum",
+      "change_1d_pct": 0.881278,
+      "change_7d_pct": 5.641895,
+      "date": "2026-12-13",
+      "delta_1d_usd": 282697624.96,
+      "delta_7d_usd": 1728258614.96,
+      "dominance_pct": 54.274831,
+      "name": "Ethereum",
+      "tvl_usd": 32360850638.96,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
-      "category": "Bridge",
+      "chain": "base",
+      "change_1d_pct": 1.557167,
+      "change_7d_pct": 9.025976,
+      "date": "2026-12-13",
+      "delta_1d_usd": 59379200.13,
+      "delta_7d_usd": 320607774.13,
+      "dominance_pct": 6.495138,
+      "name": "Base",
+      "tvl_usd": 3872664158.13,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "chain": "bsc",
+      "change_1d_pct": 0.174064,
+      "change_7d_pct": 4.475372,
+      "date": "2026-12-13",
+      "delta_1d_usd": 6335665.12,
+      "delta_7d_usd": 156190421.12,
+      "dominance_pct": 6.1153,
+      "name": "BSC",
+      "tvl_usd": 3646189406.12,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "chain": "arbitrum",
+      "change_1d_pct": 0.793305,
+      "change_7d_pct": 6.900328,
+      "date": "2026-12-13",
+      "delta_1d_usd": 8432513.34,
+      "delta_7d_usd": 69157447.34,
+      "dominance_pct": 1.796912,
+      "name": "Arbitrum",
+      "tvl_usd": 1071391702.34,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "chain": "polygon",
+      "change_1d_pct": 1.832781,
+      "change_7d_pct": 12.642106,
+      "date": "2026-12-13",
+      "delta_1d_usd": 10868890.24,
+      "delta_7d_usd": 67776756.24,
+      "dominance_pct": 1.01284,
+      "name": "Polygon",
+      "tvl_usd": 603895954.24,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "chain": "sui",
+      "change_1d_pct": 1.553606,
+      "change_7d_pct": 17.874224,
+      "date": "2026-12-13",
+      "delta_1d_usd": 5210869.82,
+      "delta_7d_usd": 51650336.82,
+      "dominance_pct": 0.571273,
+      "name": "Sui",
+      "tvl_usd": 340615819.82,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "chain": "solana",
+      "change_1d_pct": 1.159676,
+      "change_7d_pct": 0.230997,
+      "date": "2026-12-13",
+      "delta_1d_usd": 46368148.33,
+      "delta_7d_usd": 9321682.33,
+      "dominance_pct": 6.783739,
+      "name": "Solana",
+      "tvl_usd": 4044739419.33,
+      "updated_at": "2026-12-13T20:32:01Z"
+    }
+  ],
+  "top_inflows_7d_protocols": [
+    {
+      "category": "Lending",
       "chains": [
-        "bitcoin"
+        "ethereum",
+        "base",
+        "robinhood-chain",
+        "stable",
+        "arc",
+        "pharos",
+        "arbitrum",
+        "x-layer",
+        "monad",
+        "hyperliquid-l1",
+        "tempo",
+        "flare",
+        "world-chain",
+        "katana",
+        "citrea",
+        "etherlink",
+        "optimism",
+        "polygon",
+        "morph",
+        "unichain",
+        "megaeth",
+        "plume-mainnet",
+        "celo",
+        "xdc",
+        "klaytn",
+        "sei",
+        "tac",
+        "abstract",
+        "soneium",
+        "avalanche",
+        "sonic",
+        "binance",
+        "rise",
+        "0g",
+        "ink",
+        "lisk",
+        "xdai",
+        "linea",
+        "fraxtal",
+        "scroll",
+        "mode",
+        "corn",
+        "hemi",
+        "zircuit",
+        "bitlayer",
+        "botanix"
       ],
-      "change_1d_pct": 1.860529,
-      "change_7d_pct": 10.148404,
-      "date": "2026-12-12",
-      "delta_1d_usd": 59375575.71,
-      "delta_7d_usd": 299500076.39,
-      "dominance_pct": 5.466474,
-      "name": "Binance Bitcoin",
-      "primary_chain": "bitcoin",
-      "protocol": "binance-bitcoin",
-      "tvl_usd": 3250703912.19,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "change_1d_pct": 0.428452,
+      "change_7d_pct": 6.027384,
+      "date": "2026-12-13",
+      "delta_1d_usd": 36195238.58,
+      "delta_7d_usd": 482299433.11,
+      "dominance_pct": 14.229332,
+      "name": "Morpho Blue",
+      "primary_chain": "multi-chain",
+      "protocol": "morpho-blue",
+      "tvl_usd": 8484103467.83,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Liquid Staking",
+      "chains": [
+        "ethereum",
+        "solana",
+        "terra",
+        "moonriver",
+        "moonbeam"
+      ],
+      "change_1d_pct": 1.129549,
+      "change_7d_pct": 2.164359,
+      "date": "2026-12-13",
+      "delta_1d_usd": 159486936.26,
+      "delta_7d_usd": 302501814.88,
+      "dominance_pct": 23.948408,
+      "name": "Lido Liquid Staking",
+      "primary_chain": "multi-chain",
+      "protocol": "lido-liquid-staking",
+      "tvl_usd": 14279009619.47,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Yield",
@@ -727,39 +650,237 @@
         "avalanche",
         "unichain"
       ],
-      "change_1d_pct": 1.327917,
-      "change_7d_pct": 28.448875,
-      "date": "2026-12-12",
-      "delta_1d_usd": 17548348.77,
-      "delta_7d_usd": 296571414.34,
-      "dominance_pct": 2.251772,
+      "change_1d_pct": 0.371308,
+      "change_7d_pct": 27.789576,
+      "date": "2026-12-13",
+      "delta_1d_usd": 4973783.5,
+      "delta_7d_usd": 292381041.01,
+      "dominance_pct": 2.254973,
       "name": "Spark Savings",
       "primary_chain": "multi-chain",
       "protocol": "spark-savings",
-      "tvl_usd": 1339042898.49,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "tvl_usd": 1344505923.65,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Lending",
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "ripple",
+        "hyperliquid-l1",
+        "solana"
+      ],
+      "change_1d_pct": 0.481441,
+      "change_7d_pct": 17.908374,
+      "date": "2026-12-13",
+      "delta_1d_usd": 8665428.27,
+      "delta_7d_usd": 274690928.8,
+      "dominance_pct": 3.033272,
+      "name": "Maple",
+      "primary_chain": "multi-chain",
+      "protocol": "maple",
+      "tvl_usd": 1808559544.84,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Bridge",
+      "chains": [
+        "ethereum",
+        "arbitrum",
+        "base",
+        "apechain",
+        "tron",
+        "binance",
+        "solana",
+        "citrea",
+        "flare",
+        "peaq",
+        "stable",
+        "hyperliquid-l1",
+        "polygon",
+        "plasma",
+        "somnia",
+        "gensyn",
+        "abstract",
+        "fraxtal",
+        "avalanche",
+        "hemi",
+        "kava",
+        "tac",
+        "zksync-era",
+        "sei",
+        "optimism",
+        "goat",
+        "fantom",
+        "mantle",
+        "rsk",
+        "metis",
+        "chiliz",
+        "0g",
+        "manta",
+        "telos",
+        "celo",
+        "katana",
+        "robinhood-chain",
+        "linea",
+        "soneium",
+        "cronos",
+        "unichain",
+        "vana",
+        "berachain",
+        "ink",
+        "sonic",
+        "redbelly",
+        "conflux",
+        "scroll",
+        "astar",
+        "flow",
+        "core",
+        "mode",
+        "story",
+        "xdai",
+        "xdc",
+        "lightlink",
+        "monad",
+        "xpla",
+        "plume-mainnet",
+        "x-layer",
+        "tempo",
+        "blast",
+        "morph",
+        "swellchain",
+        "taiko",
+        "bob",
+        "canto",
+        "world-chain",
+        "hedera",
+        "op-bnb",
+        "moonriver",
+        "lisk",
+        "megaeth",
+        "harmony",
+        "degen",
+        "moonbeam",
+        "polygon-zkevm",
+        "zora",
+        "sophon",
+        "ethereal",
+        "etherlink",
+        "codex",
+        "kiteai",
+        "tomochain",
+        "rayls",
+        "apex-fusion",
+        "zkverify",
+        "irys",
+        "bittensor-evm",
+        "nibiru",
+        "klaytn"
+      ],
+      "change_1d_pct": 0.242269,
+      "change_7d_pct": 3.911158,
+      "date": "2026-12-13",
+      "delta_1d_usd": 16801109.18,
+      "delta_7d_usd": 261657823.14,
+      "dominance_pct": 11.65921,
+      "name": "LayerZero V2",
+      "primary_chain": "multi-chain",
+      "protocol": "layerzero-v2",
+      "tvl_usd": 6951692675.13,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Bridge",
+      "chains": [
+        "bitcoin"
+      ],
+      "change_1d_pct": 0.623569,
+      "change_7d_pct": 3.45134,
+      "date": "2026-12-13",
+      "delta_1d_usd": 35013406.83,
+      "delta_7d_usd": 188495707.97,
+      "dominance_pct": 9.476072,
+      "name": "WBTC",
+      "primary_chain": "bitcoin",
+      "protocol": "wbtc",
+      "tvl_usd": 5650017701.39,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "CDP",
+      "chains": [
+        "tron",
+        "ethereum",
+        "binance"
+      ],
+      "change_1d_pct": 2.149139,
+      "change_7d_pct": 20.181045,
+      "date": "2026-12-13",
+      "delta_1d_usd": 21020125.42,
+      "delta_7d_usd": 167769561.94,
+      "dominance_pct": 1.675653,
+      "name": "USDD",
+      "primary_chain": "multi-chain",
+      "protocol": "usdd",
+      "tvl_usd": 999092024.83,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "CDP",
+      "chains": [
+        "ethereum"
+      ],
+      "change_1d_pct": 0.354404,
+      "change_7d_pct": 3.924546,
+      "date": "2026-12-13",
+      "delta_1d_usd": 14112997.24,
+      "delta_7d_usd": 150913469.5,
+      "dominance_pct": 6.702476,
+      "name": "Sky Lending",
+      "primary_chain": "ethereum",
+      "protocol": "sky-lending",
+      "tvl_usd": 3996287385.35,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Risk Curators",
+      "chains": [
+        "stable",
+        "arc",
+        "ethereum",
+        "solana",
+        "base",
+        "robinhood-chain"
+      ],
+      "change_1d_pct": 0.066299,
+      "change_7d_pct": 108.18917,
+      "date": "2026-12-13",
+      "delta_1d_usd": 188126.18,
+      "delta_7d_usd": 147555799.04,
+      "dominance_pct": 0.476222,
+      "name": "Galaxy Curation",
+      "primary_chain": "multi-chain",
+      "protocol": "galaxy-curation",
+      "tvl_usd": 283942647.12,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Liquid Staking",
       "chains": [
-        "base",
-        "arbitrum",
-        "scroll",
-        "ethereum",
-        "berachain",
-        "optimism"
+        "tron"
       ],
-      "change_1d_pct": 1.492951,
-      "change_7d_pct": 10.573087,
-      "date": "2026-12-12",
-      "delta_1d_usd": 41702980.39,
-      "delta_7d_usd": 271087605.3,
-      "dominance_pct": 4.767461,
-      "name": "ether.fi Stake",
-      "primary_chain": "multi-chain",
-      "protocol": "ether.fi-stake",
-      "tvl_usd": 2835027613.85,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "change_1d_pct": 1.575696,
+      "change_7d_pct": 5.255594,
+      "date": "2026-12-13",
+      "delta_1d_usd": 42465144.54,
+      "delta_7d_usd": 136686843.35,
+      "dominance_pct": 4.591225,
+      "name": "JustLend sTRX",
+      "primary_chain": "tron",
+      "protocol": "justlend-strx",
+      "tvl_usd": 2737474342.56,
+      "updated_at": "2026-12-13T20:32:01Z"
     }
   ],
   "top_outflows_1d_chains": [
@@ -767,40 +888,169 @@
       "chain": "optimism",
       "change_1d_pct": -100.0,
       "change_7d_pct": -100.0,
-      "date": "2026-12-12",
-      "delta_1d_usd": -363458603.0,
-      "delta_7d_usd": -356537304.0,
+      "date": "2026-12-13",
+      "delta_1d_usd": -365022837.0,
+      "delta_7d_usd": -351377970.0,
       "dominance_pct": 0.0,
       "name": "Optimism",
       "tvl_usd": 0.0,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "polygon",
-      "change_1d_pct": -0.596882,
-      "change_7d_pct": 10.103162,
-      "date": "2026-12-12",
-      "delta_1d_usd": -3570012.41,
-      "delta_7d_usd": 54555536.59,
-      "dominance_pct": 0.999796,
-      "name": "Polygon",
-      "tvl_usd": 594540296.59,
-      "updated_at": "2026-12-12T20:28:57Z"
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "chain": "aptos",
-      "change_1d_pct": -0.382021,
-      "change_7d_pct": -25.503568,
-      "date": "2026-12-12",
-      "delta_1d_usd": -103799.13,
-      "delta_7d_usd": -9266381.13,
-      "dominance_pct": 0.045517,
+      "change_1d_pct": -0.242564,
+      "change_7d_pct": -25.604931,
+      "date": "2026-12-13",
+      "delta_1d_usd": -65718.43,
+      "delta_7d_usd": -9302181.43,
+      "dominance_pct": 0.04533,
       "name": "Aptos",
-      "tvl_usd": 27067284.87,
-      "updated_at": "2026-12-12T20:28:57Z"
+      "tvl_usd": 27027467.57,
+      "updated_at": "2026-12-13T20:32:01Z"
     }
   ],
   "top_outflows_1d_protocols": [
+    {
+      "category": "Restaking",
+      "chains": [
+        "ethereum"
+      ],
+      "change_1d_pct": -2.109776,
+      "change_7d_pct": -9.823458,
+      "date": "2026-12-13",
+      "delta_1d_usd": -67206521.0,
+      "delta_7d_usd": -339691940.87,
+      "dominance_pct": 5.229895,
+      "name": "EigenCloud",
+      "primary_chain": "ethereum",
+      "protocol": "eigencloud",
+      "tvl_usd": 3118275243.44,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "RWA",
+      "chains": [
+        "ethereum",
+        "base",
+        "arbitrum",
+        "avalanche"
+      ],
+      "change_1d_pct": -11.013561,
+      "change_7d_pct": -35.640852,
+      "date": "2026-12-13",
+      "delta_1d_usd": -33767003.05,
+      "delta_7d_usd": -151086745.36,
+      "dominance_pct": 0.45758,
+      "name": "Re",
+      "primary_chain": "multi-chain",
+      "protocol": "re",
+      "tvl_usd": 272827772.38,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Bridge",
+      "chains": [
+        "ethereum",
+        "binance",
+        "solana",
+        "polygon",
+        "near",
+        "avalanche",
+        "sui",
+        "base",
+        "arbitrum",
+        "algorand",
+        "optimism",
+        "aptos",
+        "celo",
+        "klaytn",
+        "terra",
+        "oasis",
+        "aurora",
+        "fantom",
+        "karura",
+        "acala",
+        "moonbeam",
+        "terra2",
+        "injective",
+        "xpla"
+      ],
+      "change_1d_pct": -3.255654,
+      "change_7d_pct": 1.699262,
+      "date": "2026-12-13",
+      "delta_1d_usd": -29507606.17,
+      "delta_7d_usd": 14650885.68,
+      "dominance_pct": 1.470618,
+      "name": "Portal",
+      "primary_chain": "multi-chain",
+      "protocol": "portal",
+      "tvl_usd": 876842086.9,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Yield",
+      "chains": [
+        "ethereum",
+        "monad",
+        "x-layer",
+        "arbitrum",
+        "binance",
+        "hyperliquid-l1",
+        "base",
+        "plasma",
+        "sonic",
+        "robinhood-chain",
+        "mantle",
+        "avalanche",
+        "berachain",
+        "optimism"
+      ],
+      "change_1d_pct": -2.566954,
+      "change_7d_pct": -24.659473,
+      "date": "2026-12-13",
+      "delta_1d_usd": -14095449.12,
+      "delta_7d_usd": -175114574.54,
+      "dominance_pct": 0.897317,
+      "name": "Pendle V2",
+      "primary_chain": "multi-chain",
+      "protocol": "pendle-v2",
+      "tvl_usd": 535016487.71,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Liquid Staking",
+      "chains": [
+        "solana"
+      ],
+      "change_1d_pct": -2.090684,
+      "change_7d_pct": -11.199026,
+      "date": "2026-12-13",
+      "delta_1d_usd": -10748131.16,
+      "delta_7d_usd": -63479154.72,
+      "dominance_pct": 0.844204,
+      "name": "Binance Staked SOL",
+      "primary_chain": "solana",
+      "protocol": "binance-staked-sol",
+      "tvl_usd": 503348327.85,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Liquid Staking",
+      "chains": [
+        "binance"
+      ],
+      "change_1d_pct": -2.168854,
+      "change_7d_pct": -4.619766,
+      "date": "2026-12-13",
+      "delta_1d_usd": -9577161.14,
+      "delta_7d_usd": -20924024.34,
+      "dominance_pct": 0.72454,
+      "name": "Lista Liquid Staking",
+      "primary_chain": "binance",
+      "protocol": "lista-liquid-staking",
+      "tvl_usd": 431999884.83,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
     {
       "category": "Onchain Capital Allocator",
       "chains": [
@@ -810,402 +1060,34 @@
         "plume-mainnet",
         "robinhood-chain"
       ],
-      "change_1d_pct": -9.176273,
-      "change_7d_pct": 1.815619,
-      "date": "2026-12-12",
-      "delta_1d_usd": -88624959.19,
-      "delta_7d_usd": 15642254.96,
-      "dominance_pct": 1.475091,
+      "change_1d_pct": -0.569309,
+      "change_7d_pct": 15.427258,
+      "date": "2026-12-13",
+      "delta_1d_usd": -4993864.63,
+      "delta_7d_usd": 116570746.15,
+      "dominance_pct": 1.46281,
       "name": "Grove Finance",
       "primary_chain": "multi-chain",
       "protocol": "grove-finance",
-      "tvl_usd": 877180606.69,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Restaking",
-      "chains": [
-        "ethereum"
-      ],
-      "change_1d_pct": -2.157514,
-      "change_7d_pct": -2.215966,
-      "date": "2026-12-12",
-      "delta_1d_usd": -70400007.27,
-      "delta_7d_usd": -72350528.04,
-      "dominance_pct": 5.36879,
-      "name": "EigenCloud",
-      "primary_chain": "ethereum",
-      "protocol": "eigencloud",
-      "tvl_usd": 3192614926.88,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Risk Curators",
-      "chains": [
-        "base",
-        "ethereum",
-        "robinhood-chain",
-        "arbitrum",
-        "solana",
-        "x-layer",
-        "monad",
-        "arc",
-        "katana",
-        "polygon",
-        "unichain",
-        "corn"
-      ],
-      "change_1d_pct": -2.951935,
-      "change_7d_pct": 0.914014,
-      "date": "2026-12-12",
-      "delta_1d_usd": -65940369.64,
-      "delta_7d_usd": 19635088.11,
-      "dominance_pct": 3.645535,
-      "name": "Steakhouse Financial",
-      "primary_chain": "multi-chain",
-      "protocol": "steakhouse-financial",
-      "tvl_usd": 2167860890.82,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Canonical Bridge",
-      "chains": [
-        "ethereum",
-        "base",
-        "pgn"
-      ],
-      "change_1d_pct": -5.463097,
-      "change_7d_pct": -0.107809,
-      "date": "2026-12-12",
-      "delta_1d_usd": -38464818.41,
-      "delta_7d_usd": -718371.21,
-      "dominance_pct": 1.119325,
-      "name": "Optimism Bridge",
-      "primary_chain": "multi-chain",
-      "protocol": "optimism-bridge",
-      "tvl_usd": 665619664.76,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "RWA",
-      "chains": [
-        "ethereum",
-        "base",
-        "arbitrum",
-        "avalanche"
-      ],
-      "change_1d_pct": -9.780164,
-      "change_7d_pct": -27.903318,
-      "date": "2026-12-12",
-      "delta_1d_usd": -33236165.81,
-      "delta_7d_usd": -118660828.63,
-      "dominance_pct": 0.515581,
-      "name": "Re",
-      "primary_chain": "multi-chain",
-      "protocol": "re",
-      "tvl_usd": 306596226.34,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Bridge",
-      "chains": [
-        "ethereum"
-      ],
-      "change_1d_pct": -0.940551,
-      "change_7d_pct": -5.517206,
-      "date": "2026-12-12",
-      "delta_1d_usd": -32126303.04,
-      "delta_7d_usd": -197579001.37,
-      "dominance_pct": 5.689894,
-      "name": "TENET",
-      "primary_chain": "ethereum",
-      "protocol": "tenet",
-      "tvl_usd": 3383563267.64,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "tvl_usd": 872186224.9,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Lending",
       "chains": [
-        "ethereum"
+        "ink"
       ],
-      "change_1d_pct": -9.481083,
-      "change_7d_pct": -9.404416,
-      "date": "2026-12-12",
-      "delta_1d_usd": -23629795.88,
-      "delta_7d_usd": -23418882.67,
-      "dominance_pct": 0.379377,
-      "name": "Aave Horizon RWA",
-      "primary_chain": "ethereum",
-      "protocol": "aave-horizon-rwa",
-      "tvl_usd": 225601178.76,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Yield",
-      "chains": [
-        "ethereum",
-        "monad",
-        "x-layer",
-        "arbitrum",
-        "binance",
-        "hyperliquid-l1",
-        "base",
-        "plasma",
-        "sonic",
-        "robinhood-chain",
-        "mantle",
-        "avalanche",
-        "berachain",
-        "optimism"
-      ],
-      "change_1d_pct": -2.5612,
-      "change_7d_pct": -22.74641,
-      "date": "2026-12-12",
-      "delta_1d_usd": -14405130.46,
-      "delta_7d_usd": -161361451.81,
-      "dominance_pct": 0.921585,
-      "name": "Pendle V2",
-      "primary_chain": "multi-chain",
-      "protocol": "pendle-v2",
-      "tvl_usd": 548031588.37,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Lending",
-      "chains": [
-        "bitcoin",
-        "ethereum",
-        "ripple",
-        "hyperliquid-l1",
-        "solana"
-      ],
-      "change_1d_pct": -0.486161,
-      "change_7d_pct": 17.478667,
-      "date": "2026-12-12",
-      "delta_1d_usd": -8786546.68,
-      "delta_7d_usd": 267590551.64,
-      "dominance_pct": 3.024485,
-      "name": "Maple",
-      "primary_chain": "multi-chain",
-      "protocol": "maple",
-      "tvl_usd": 1798545729.41,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Onchain Capital Allocator",
-      "chains": [
-        "ethereum",
-        "x-layer",
-        "arbitrum",
-        "base",
-        "robinhood-chain",
-        "optimism",
-        "avalanche",
-        "unichain"
-      ],
-      "change_1d_pct": -0.47171,
-      "change_7d_pct": -2.932671,
-      "date": "2026-12-12",
-      "delta_1d_usd": -6796809.39,
-      "delta_7d_usd": -43327844.67,
-      "dominance_pct": 2.411608,
-      "name": "Spark Liquidity Layer",
-      "primary_chain": "multi-chain",
-      "protocol": "spark-liquidity-layer",
-      "tvl_usd": 1434091457.45,
-      "updated_at": "2026-12-12T20:28:58Z"
-    }
-  ],
-  "top_outflows_7d_chains": [
-    {
-      "chain": "optimism",
-      "change_1d_pct": -100.0,
-      "change_7d_pct": -100.0,
-      "date": "2026-12-12",
-      "delta_1d_usd": -363458603.0,
-      "delta_7d_usd": -356537304.0,
-      "dominance_pct": 0.0,
-      "name": "Optimism",
-      "tvl_usd": 0.0,
-      "updated_at": "2026-12-12T20:28:57Z"
-    },
-    {
-      "chain": "aptos",
-      "change_1d_pct": -0.382021,
-      "change_7d_pct": -25.503568,
-      "date": "2026-12-12",
-      "delta_1d_usd": -103799.13,
-      "delta_7d_usd": -9266381.13,
-      "dominance_pct": 0.045517,
-      "name": "Aptos",
-      "tvl_usd": 27067284.87,
-      "updated_at": "2026-12-12T20:28:57Z"
-    }
-  ],
-  "top_outflows_7d_protocols": [
-    {
-      "category": "Bridge",
-      "chains": [
-        "ethereum"
-      ],
-      "change_1d_pct": -0.940551,
-      "change_7d_pct": -5.517206,
-      "date": "2026-12-12",
-      "delta_1d_usd": -32126303.04,
-      "delta_7d_usd": -197579001.37,
-      "dominance_pct": 5.689894,
-      "name": "TENET",
-      "primary_chain": "ethereum",
-      "protocol": "tenet",
-      "tvl_usd": 3383563267.64,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Yield",
-      "chains": [
-        "ethereum",
-        "monad",
-        "x-layer",
-        "arbitrum",
-        "binance",
-        "hyperliquid-l1",
-        "base",
-        "plasma",
-        "sonic",
-        "robinhood-chain",
-        "mantle",
-        "avalanche",
-        "berachain",
-        "optimism"
-      ],
-      "change_1d_pct": -2.5612,
-      "change_7d_pct": -22.74641,
-      "date": "2026-12-12",
-      "delta_1d_usd": -14405130.46,
-      "delta_7d_usd": -161361451.81,
-      "dominance_pct": 0.921585,
-      "name": "Pendle V2",
-      "primary_chain": "multi-chain",
-      "protocol": "pendle-v2",
-      "tvl_usd": 548031588.37,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "RWA",
-      "chains": [
-        "ethereum",
-        "base",
-        "arbitrum",
-        "avalanche"
-      ],
-      "change_1d_pct": -9.780164,
-      "change_7d_pct": -27.903318,
-      "date": "2026-12-12",
-      "delta_1d_usd": -33236165.81,
-      "delta_7d_usd": -118660828.63,
-      "dominance_pct": 0.515581,
-      "name": "Re",
-      "primary_chain": "multi-chain",
-      "protocol": "re",
-      "tvl_usd": 306596226.34,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Restaking",
-      "chains": [
-        "ethereum"
-      ],
-      "change_1d_pct": -2.157514,
-      "change_7d_pct": -2.215966,
-      "date": "2026-12-12",
-      "delta_1d_usd": -70400007.27,
-      "delta_7d_usd": -72350528.04,
-      "dominance_pct": 5.36879,
-      "name": "EigenCloud",
-      "primary_chain": "ethereum",
-      "protocol": "eigencloud",
-      "tvl_usd": 3192614926.88,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Bridge",
-      "chains": [
-        "hyperliquid-l1",
-        "arbitrum"
-      ],
-      "change_1d_pct": 0.255653,
-      "change_7d_pct": -1.286135,
-      "date": "2026-12-12",
-      "delta_1d_usd": 13931624.21,
-      "delta_7d_usd": -71181524.29,
-      "dominance_pct": 9.187322,
-      "name": "Hyperliquid Bridge",
-      "primary_chain": "multi-chain",
-      "protocol": "hyperliquid-bridge",
-      "tvl_usd": 5463350075.01,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Lending",
-      "chains": [
-        "solana"
-      ],
-      "change_1d_pct": -0.012022,
-      "change_7d_pct": -6.379018,
-      "date": "2026-12-12",
-      "delta_1d_usd": -109389.05,
-      "delta_7d_usd": -61990432.47,
-      "dominance_pct": 1.529938,
-      "name": "Kamino Lend",
-      "primary_chain": "solana",
-      "protocol": "kamino-lend",
-      "tvl_usd": 909796034.58,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Bridge",
-      "chains": [
-        "binance",
-        "ethereum",
-        "arbitrum",
-        "solana",
-        "scroll"
-      ],
-      "change_1d_pct": 0.462891,
-      "change_7d_pct": -9.39794,
-      "date": "2026-12-12",
-      "delta_1d_usd": 2122861.6,
-      "delta_7d_usd": -47790653.77,
-      "dominance_pct": 0.77478,
-      "name": "Aster Bridge",
-      "primary_chain": "multi-chain",
-      "protocol": "aster-bridge",
-      "tvl_usd": 460732011.54,
-      "updated_at": "2026-12-12T20:28:58Z"
-    },
-    {
-      "category": "Onchain Capital Allocator",
-      "chains": [
-        "ethereum",
-        "x-layer",
-        "arbitrum",
-        "base",
-        "robinhood-chain",
-        "optimism",
-        "avalanche",
-        "unichain"
-      ],
-      "change_1d_pct": -0.47171,
-      "change_7d_pct": -2.932671,
-      "date": "2026-12-12",
-      "delta_1d_usd": -6796809.39,
-      "delta_7d_usd": -43327844.67,
-      "dominance_pct": 2.411608,
-      "name": "Spark Liquidity Layer",
-      "primary_chain": "multi-chain",
-      "protocol": "spark-liquidity-layer",
-      "tvl_usd": 1434091457.45,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "change_1d_pct": -0.757644,
+      "change_7d_pct": 24.5112,
+      "date": "2026-12-13",
+      "delta_1d_usd": -4827151.23,
+      "delta_7d_usd": 124474064.84,
+      "dominance_pct": 1.060477,
+      "name": "Tydro",
+      "primary_chain": "ink",
+      "protocol": "tydro",
+      "tvl_usd": 632299319.6,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Privacy",
@@ -1216,39 +1098,261 @@
         "xdai",
         "avalanche",
         "polygon",
-        "optimism",
-        "ethereumclassic"
+        "ethereumclassic",
+        "optimism"
       ],
-      "change_1d_pct": 1.012394,
-      "change_7d_pct": -7.893531,
-      "date": "2026-12-12",
-      "delta_1d_usd": 4244107.48,
-      "delta_7d_usd": -36290484.34,
-      "dominance_pct": 0.712101,
+      "change_1d_pct": -1.079426,
+      "change_7d_pct": -13.602454,
+      "date": "2026-12-13",
+      "delta_1d_usd": -4582666.6,
+      "delta_7d_usd": -66119225.05,
+      "dominance_pct": 0.704353,
       "name": "Tornado Cash",
       "primary_chain": "multi-chain",
       "protocol": "tornado-cash",
-      "tvl_usd": 423459212.62,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "tvl_usd": 419963845.52,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Lending",
+      "chains": [
+        "solana"
+      ],
+      "change_1d_pct": -0.465758,
+      "change_7d_pct": -10.36229,
+      "date": "2026-12-13",
+      "delta_1d_usd": -4237450.31,
+      "delta_7d_usd": -104684292.97,
+      "dominance_pct": 1.518781,
+      "name": "Kamino Lend",
+      "primary_chain": "solana",
+      "protocol": "kamino-lend",
+      "tvl_usd": 905558584.27,
+      "updated_at": "2026-12-13T20:32:01Z"
+    }
+  ],
+  "top_outflows_7d_chains": [
+    {
+      "chain": "optimism",
+      "change_1d_pct": -100.0,
+      "change_7d_pct": -100.0,
+      "date": "2026-12-13",
+      "delta_1d_usd": -365022837.0,
+      "delta_7d_usd": -351377970.0,
+      "dominance_pct": 0.0,
+      "name": "Optimism",
+      "tvl_usd": 0.0,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "chain": "aptos",
+      "change_1d_pct": -0.242564,
+      "change_7d_pct": -25.604931,
+      "date": "2026-12-13",
+      "delta_1d_usd": -65718.43,
+      "delta_7d_usd": -9302181.43,
+      "dominance_pct": 0.04533,
+      "name": "Aptos",
+      "tvl_usd": 27027467.57,
+      "updated_at": "2026-12-13T20:32:01Z"
+    }
+  ],
+  "top_outflows_7d_protocols": [
+    {
+      "category": "Restaking",
+      "chains": [
+        "ethereum"
+      ],
+      "change_1d_pct": -2.109776,
+      "change_7d_pct": -9.823458,
+      "date": "2026-12-13",
+      "delta_1d_usd": -67206521.0,
+      "delta_7d_usd": -339691940.87,
+      "dominance_pct": 5.229895,
+      "name": "EigenCloud",
+      "primary_chain": "ethereum",
+      "protocol": "eigencloud",
+      "tvl_usd": 3118275243.44,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Yield",
+      "chains": [
+        "ethereum",
+        "monad",
+        "x-layer",
+        "arbitrum",
+        "binance",
+        "hyperliquid-l1",
+        "base",
+        "plasma",
+        "sonic",
+        "robinhood-chain",
+        "mantle",
+        "avalanche",
+        "berachain",
+        "optimism"
+      ],
+      "change_1d_pct": -2.566954,
+      "change_7d_pct": -24.659473,
+      "date": "2026-12-13",
+      "delta_1d_usd": -14095449.12,
+      "delta_7d_usd": -175114574.54,
+      "dominance_pct": 0.897317,
+      "name": "Pendle V2",
+      "primary_chain": "multi-chain",
+      "protocol": "pendle-v2",
+      "tvl_usd": 535016487.71,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "RWA",
+      "chains": [
+        "ethereum",
+        "base",
+        "arbitrum",
+        "avalanche"
+      ],
+      "change_1d_pct": -11.013561,
+      "change_7d_pct": -35.640852,
+      "date": "2026-12-13",
+      "delta_1d_usd": -33767003.05,
+      "delta_7d_usd": -151086745.36,
+      "dominance_pct": 0.45758,
+      "name": "Re",
+      "primary_chain": "multi-chain",
+      "protocol": "re",
+      "tvl_usd": 272827772.38,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Bridge",
+      "chains": [
+        "hyperliquid-l1",
+        "arbitrum"
+      ],
+      "change_1d_pct": -0.068636,
+      "change_7d_pct": -2.120237,
+      "date": "2026-12-13",
+      "delta_1d_usd": -3749822.77,
+      "delta_7d_usd": -118264631.56,
+      "dominance_pct": 9.15676,
+      "name": "Hyperliquid Bridge",
+      "primary_chain": "multi-chain",
+      "protocol": "hyperliquid-bridge",
+      "tvl_usd": 5459631072.5,
+      "updated_at": "2026-12-13T20:32:01Z"
     },
     {
       "category": "Liquid Staking",
       "chains": [
         "solana"
       ],
-      "change_1d_pct": 1.482126,
-      "change_7d_pct": -3.360759,
-      "date": "2026-12-12",
-      "delta_1d_usd": 10938315.11,
-      "delta_7d_usd": -26045872.43,
-      "dominance_pct": 1.259462,
+      "change_1d_pct": -0.276884,
+      "change_7d_pct": -12.352438,
+      "date": "2026-12-13",
+      "delta_1d_usd": -2083725.68,
+      "delta_7d_usd": -105767364.48,
+      "dominance_pct": 1.258686,
       "name": "Sanctum Validator LSTs",
       "primary_chain": "solana",
       "protocol": "sanctum-validator-lsts",
-      "tvl_usd": 748953749.79,
-      "updated_at": "2026-12-12T20:28:58Z"
+      "tvl_usd": 750479537.91,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Lending",
+      "chains": [
+        "solana"
+      ],
+      "change_1d_pct": -0.465758,
+      "change_7d_pct": -10.36229,
+      "date": "2026-12-13",
+      "delta_1d_usd": -4237450.31,
+      "delta_7d_usd": -104684292.97,
+      "dominance_pct": 1.518781,
+      "name": "Kamino Lend",
+      "primary_chain": "solana",
+      "protocol": "kamino-lend",
+      "tvl_usd": 905558584.27,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Bridge",
+      "chains": [
+        "ethereum"
+      ],
+      "change_1d_pct": 0.151143,
+      "change_7d_pct": -2.283473,
+      "date": "2026-12-13",
+      "delta_1d_usd": 5114284.88,
+      "delta_7d_usd": -79191890.11,
+      "dominance_pct": 5.683704,
+      "name": "TENET",
+      "primary_chain": "ethereum",
+      "protocol": "tenet",
+      "tvl_usd": 3388854255.61,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Privacy",
+      "chains": [
+        "ethereum",
+        "binance",
+        "arbitrum",
+        "xdai",
+        "avalanche",
+        "polygon",
+        "ethereumclassic",
+        "optimism"
+      ],
+      "change_1d_pct": -1.079426,
+      "change_7d_pct": -13.602454,
+      "date": "2026-12-13",
+      "delta_1d_usd": -4582666.6,
+      "delta_7d_usd": -66119225.05,
+      "dominance_pct": 0.704353,
+      "name": "Tornado Cash",
+      "primary_chain": "multi-chain",
+      "protocol": "tornado-cash",
+      "tvl_usd": 419963845.52,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Liquid Staking",
+      "chains": [
+        "solana"
+      ],
+      "change_1d_pct": -2.090684,
+      "change_7d_pct": -11.199026,
+      "date": "2026-12-13",
+      "delta_1d_usd": -10748131.16,
+      "delta_7d_usd": -63479154.72,
+      "dominance_pct": 0.844204,
+      "name": "Binance Staked SOL",
+      "primary_chain": "solana",
+      "protocol": "binance-staked-sol",
+      "tvl_usd": 503348327.85,
+      "updated_at": "2026-12-13T20:32:01Z"
+    },
+    {
+      "category": "Canonical Bridge",
+      "chains": [
+        "ethereum"
+      ],
+      "change_1d_pct": 4.36942,
+      "change_7d_pct": -2.272493,
+      "date": "2026-12-13",
+      "delta_1d_usd": 91307077.59,
+      "delta_7d_usd": -50715362.64,
+      "dominance_pct": 3.657905,
+      "name": "Base Bridge",
+      "primary_chain": "ethereum",
+      "protocol": "base-bridge",
+      "tvl_usd": 2180991083.55,
+      "updated_at": "2026-12-13T20:32:01Z"
     }
   ],
-  "total_defi_tvl_usd": 59466188205.41,
-  "updated_at": "2026-12-12T20:28:58Z"
+  "total_defi_tvl_usd": 59624046436.19,
+  "updated_at": "2026-12-13T20:32:31Z"
 }
