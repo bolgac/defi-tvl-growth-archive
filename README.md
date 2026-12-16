@@ -6,16 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bolgac/defi-tvl-growth-archive/stargazers">
-    <img alt="GitHub Stars" src="https://img.shields.io/github/stars/bolgac/defi-tvl-growth-archive?style=for-the-badge&logo=github">
-  </a>
   <a href="https://github.com/bolgac/defi-tvl-growth-archive/commits/main">
     <img alt="Last Commit" src="https://img.shields.io/github/last-commit/bolgac/defi-tvl-growth-archive?style=for-the-badge&logo=git">
   </a>
   <img alt="Automated Sync" src="https://img.shields.io/badge/sync-daily%20automated-brightgreen?style=for-the-badge&logo=githubactions">
-  <img alt="Zero Runtime Dependencies" src="https://img.shields.io/badge/runtime%20deps-zero-blueviolet?style=for-the-badge&logo=python">
   <img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-blue?style=for-the-badge&logo=python">
-  <img alt="Schema Version" src="https://img.shields.io/badge/schema-v1.0.0-informational?style=for-the-badge">
   <a href="./LICENSE">
     <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge">
   </a>
