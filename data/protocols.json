@@ -21,7 +21,7 @@
       "primary_chain": "multi-chain",
       "protocol": "lido-liquid-staking",
       "tvl_usd": 15134748931.9,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -58,7 +58,7 @@
       "primary_chain": "multi-chain",
       "protocol": "aave-v3",
       "tvl_usd": 12961875279.47,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -120,7 +120,7 @@
       "primary_chain": "multi-chain",
       "protocol": "morpho-blue",
       "tvl_usd": 8773586779.18,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Staking Pool",
@@ -137,7 +137,7 @@
       "primary_chain": "ethereum",
       "protocol": "ssv-network",
       "tvl_usd": 8412386122.01,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -244,7 +244,7 @@
       "primary_chain": "multi-chain",
       "protocol": "layerzero-v2",
       "tvl_usd": 7106786481.01,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -262,7 +262,7 @@
       "primary_chain": "multi-chain",
       "protocol": "binance-staked-eth",
       "tvl_usd": 6114321633.66,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -279,7 +279,7 @@
       "primary_chain": "bitcoin",
       "protocol": "wbtc",
       "tvl_usd": 5811088705.79,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -297,7 +297,7 @@
       "primary_chain": "multi-chain",
       "protocol": "hyperliquid-bridge",
       "tvl_usd": 5477861158.05,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -318,7 +318,7 @@
       "primary_chain": "multi-chain",
       "protocol": "coinbase-bridge",
       "tvl_usd": 5460083057.98,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Basis Trading",
@@ -335,7 +335,7 @@
       "primary_chain": "ethereum",
       "protocol": "ethena-usde",
       "tvl_usd": 5065118475.38,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "CDP",
@@ -352,7 +352,7 @@
       "primary_chain": "ethereum",
       "protocol": "sky-lending",
       "tvl_usd": 4375196117.1,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -369,7 +369,7 @@
       "primary_chain": "bitcoin",
       "protocol": "binance-bitcoin",
       "tvl_usd": 3358959673.44,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Restaking",
@@ -386,7 +386,7 @@
       "primary_chain": "ethereum",
       "protocol": "eigencloud",
       "tvl_usd": 3299035736.95,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -408,7 +408,7 @@
       "primary_chain": "multi-chain",
       "protocol": "ether.fi-stake",
       "tvl_usd": 3104071519.85,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -425,7 +425,7 @@
       "primary_chain": "ethereum",
       "protocol": "tenet",
       "tvl_usd": 3037032784.19,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -443,7 +443,7 @@
       "primary_chain": "multi-chain",
       "protocol": "sparklend",
       "tvl_usd": 2959319193.9,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -460,7 +460,7 @@
       "primary_chain": "tron",
       "protocol": "justlend-strx",
       "tvl_usd": 2834441325.63,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Risk Curators",
@@ -481,7 +481,7 @@
       "primary_chain": "multi-chain",
       "protocol": "sentora-curator",
       "tvl_usd": 2681494462.36,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -498,7 +498,7 @@
       "primary_chain": "tron",
       "protocol": "justlend-v1",
       "tvl_usd": 2620671851.96,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Canonical Bridge",
@@ -515,7 +515,7 @@
       "primary_chain": "ethereum",
       "protocol": "arbitrum-bridge",
       "tvl_usd": 2552489207.16,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Risk Curators",
@@ -543,7 +543,7 @@
       "primary_chain": "multi-chain",
       "protocol": "steakhouse-financial",
       "tvl_usd": 2276856863.34,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Canonical Bridge",
@@ -560,7 +560,7 @@
       "primary_chain": "ethereum",
       "protocol": "base-bridge",
       "tvl_usd": 2102315477.69,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Canonical Bridge",
@@ -577,7 +577,7 @@
       "primary_chain": "ethereum",
       "protocol": "polygon-bridge",
       "tvl_usd": 1936200784.17,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -598,7 +598,7 @@
       "primary_chain": "multi-chain",
       "protocol": "maple",
       "tvl_usd": 1806830372.51,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -635,7 +635,7 @@
       "primary_chain": "multi-chain",
       "protocol": "ccip",
       "tvl_usd": 1721727702.11,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -652,7 +652,7 @@
       "primary_chain": "tron",
       "protocol": "justcryptos",
       "tvl_usd": 1633744358.03,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -669,7 +669,7 @@
       "primary_chain": "hyperliquid-l1",
       "protocol": "hyperliquid-earn",
       "tvl_usd": 1564164700.04,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Basis Trading",
@@ -686,7 +686,7 @@
       "primary_chain": "ethereum",
       "protocol": "falcon-finance",
       "tvl_usd": 1457624462.28,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Yield",
@@ -710,7 +710,7 @@
       "primary_chain": "multi-chain",
       "protocol": "spark-savings",
       "tvl_usd": 1391125696.86,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Onchain Capital Allocator",
@@ -739,7 +739,7 @@
       "primary_chain": "multi-chain",
       "protocol": "veda",
       "tvl_usd": 1342943797.46,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Risk Curators",
@@ -770,7 +770,7 @@
       "primary_chain": "multi-chain",
       "protocol": "gauntlet",
       "tvl_usd": 1333337131.49,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Onchain Capital Allocator",
@@ -794,7 +794,7 @@
       "primary_chain": "multi-chain",
       "protocol": "spark-liquidity-layer",
       "tvl_usd": 1271475782.03,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Staking Pool",
@@ -811,7 +811,7 @@
       "primary_chain": "ethereum",
       "protocol": "obol",
       "tvl_usd": 1175698442.34,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -872,7 +872,7 @@
       "primary_chain": "multi-chain",
       "protocol": "uniswap-v3",
       "tvl_usd": 1140457975.08,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Onchain Capital Allocator",
@@ -893,7 +893,7 @@
       "primary_chain": "multi-chain",
       "protocol": "grove-finance",
       "tvl_usd": 1109365110.59,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -913,7 +913,7 @@
       "primary_chain": "multi-chain",
       "protocol": "aave-v4",
       "tvl_usd": 1034837260.87,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -940,7 +940,7 @@
       "primary_chain": "multi-chain",
       "protocol": "pancakeswap-amm",
       "tvl_usd": 1034187428.02,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -966,7 +966,7 @@
       "primary_chain": "multi-chain",
       "protocol": "compound-v3",
       "tvl_usd": 983520481.17,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "CDP",
@@ -985,7 +985,7 @@
       "primary_chain": "multi-chain",
       "protocol": "usdd",
       "tvl_usd": 945831301.19,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -1024,7 +1024,7 @@
       "primary_chain": "multi-chain",
       "protocol": "uniswap-v4",
       "tvl_usd": 930497818.48,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Onchain Capital Allocator",
@@ -1045,7 +1045,7 @@
       "primary_chain": "multi-chain",
       "protocol": "concrete",
       "tvl_usd": 916302603.49,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -1062,7 +1062,7 @@
       "primary_chain": "solana",
       "protocol": "jupiter-lend",
       "tvl_usd": 908075954.19,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -1086,7 +1086,7 @@
       "primary_chain": "multi-chain",
       "protocol": "unit",
       "tvl_usd": 900011141.07,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -1126,7 +1126,7 @@
       "primary_chain": "multi-chain",
       "protocol": "portal",
       "tvl_usd": 886449230.43,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -1174,7 +1174,7 @@
       "primary_chain": "multi-chain",
       "protocol": "curve-dex",
       "tvl_usd": 873822249.64,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -1191,7 +1191,7 @@
       "primary_chain": "solana",
       "protocol": "kamino-lend",
       "tvl_usd": 869064151.05,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Canonical Bridge",
@@ -1210,7 +1210,7 @@
       "primary_chain": "multi-chain",
       "protocol": "optimism-bridge",
       "tvl_usd": 777897741.02,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1227,7 +1227,7 @@
       "primary_chain": "solana",
       "protocol": "sanctum-validator-lsts",
       "tvl_usd": 776963393.33,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -1251,7 +1251,7 @@
       "primary_chain": "multi-chain",
       "protocol": "venus-core-pool",
       "tvl_usd": 776501476.12,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1268,7 +1268,7 @@
       "primary_chain": "ethereum",
       "protocol": "rocket-pool",
       "tvl_usd": 733168318.97,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -1285,7 +1285,7 @@
       "primary_chain": "solana",
       "protocol": "raydium-amm",
       "tvl_usd": 693820052.87,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -1304,7 +1304,7 @@
       "primary_chain": "multi-chain",
       "protocol": "lista-lending",
       "tvl_usd": 635377616.54,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Onchain Capital Allocator",
@@ -1335,7 +1335,7 @@
       "primary_chain": "multi-chain",
       "protocol": "upshift",
       "tvl_usd": 620518874.66,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -1352,7 +1352,7 @@
       "primary_chain": "bitcoin",
       "protocol": "kraken-bitcoin",
       "tvl_usd": 612966296.48,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -1374,7 +1374,7 @@
       "primary_chain": "multi-chain",
       "protocol": "fluid-lending",
       "tvl_usd": 612336250.26,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -1408,7 +1408,7 @@
       "primary_chain": "multi-chain",
       "protocol": "uniswap-v2",
       "tvl_usd": 610092196.0,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1425,7 +1425,7 @@
       "primary_chain": "hyperliquid-l1",
       "protocol": "kinetiq-khype",
       "tvl_usd": 599661500.88,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1442,7 +1442,7 @@
       "primary_chain": "solana",
       "protocol": "jito-liquid-staking",
       "tvl_usd": 594621352.33,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Derivatives",
@@ -1459,7 +1459,7 @@
       "primary_chain": "solana",
       "protocol": "jupiter-perpetual-exchange",
       "tvl_usd": 561274388.26,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1477,7 +1477,7 @@
       "primary_chain": "multi-chain",
       "protocol": "stakewise-v3",
       "tvl_usd": 552779291.64,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -1504,7 +1504,7 @@
       "primary_chain": "multi-chain",
       "protocol": "pancakeswap-amm-v3",
       "tvl_usd": 543795751.76,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1521,7 +1521,7 @@
       "primary_chain": "solana",
       "protocol": "binance-staked-sol",
       "tvl_usd": 525923535.16,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -1539,7 +1539,7 @@
       "primary_chain": "multi-chain",
       "protocol": "lighter-bridge",
       "tvl_usd": 522177537.44,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Yield",
@@ -1569,7 +1569,7 @@
       "primary_chain": "multi-chain",
       "protocol": "pendle-v2",
       "tvl_usd": 460003532.49,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Risk Curators",
@@ -1587,7 +1587,7 @@
       "primary_chain": "multi-chain",
       "protocol": "nonce-capital",
       "tvl_usd": 459678847.83,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -1607,7 +1607,7 @@
       "primary_chain": "multi-chain",
       "protocol": "merlins-seal",
       "tvl_usd": 458904566.15,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -1624,7 +1624,7 @@
       "primary_chain": "anubis",
       "protocol": "rocketswap-anubis-v2",
       "tvl_usd": 458378023.39,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -1645,7 +1645,7 @@
       "primary_chain": "multi-chain",
       "protocol": "aster-bridge",
       "tvl_usd": 453483734.96,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1662,7 +1662,7 @@
       "primary_chain": "binance",
       "protocol": "lista-liquid-staking",
       "tvl_usd": 446678063.85,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "CDP Manager",
@@ -1682,7 +1682,7 @@
       "primary_chain": "multi-chain",
       "protocol": "defi-saver-asset-management",
       "tvl_usd": 444039294.29,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Restaking",
@@ -1699,7 +1699,7 @@
       "primary_chain": "ethereum",
       "protocol": "kelp",
       "tvl_usd": 435688440.03,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "RWA",
@@ -1719,7 +1719,7 @@
       "primary_chain": "multi-chain",
       "protocol": "huma",
       "tvl_usd": 426361288.8,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1736,7 +1736,7 @@
       "primary_chain": "ethereum",
       "protocol": "liquid-collective",
       "tvl_usd": 378941856.12,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Canonical Bridge",
@@ -1753,7 +1753,7 @@
       "primary_chain": "ethereum",
       "protocol": "robinhood-chain-bridge",
       "tvl_usd": 369836077.85,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Privacy",
@@ -1777,7 +1777,7 @@
       "primary_chain": "multi-chain",
       "protocol": "tornado-cash",
       "tvl_usd": 359987259.64,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1794,7 +1794,7 @@
       "primary_chain": "ethereum",
       "protocol": "meth-protocol",
       "tvl_usd": 351839671.91,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "RWA",
@@ -1812,7 +1812,7 @@
       "primary_chain": "multi-chain",
       "protocol": "ethena-usdtb",
       "tvl_usd": 336097154.9,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -1830,7 +1830,7 @@
       "primary_chain": "multi-chain",
       "protocol": "etherfi-borrowing-market",
       "tvl_usd": 323642092.9,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Yield",
@@ -1850,7 +1850,7 @@
       "primary_chain": "multi-chain",
       "protocol": "convex-finance",
       "tvl_usd": 311856360.29,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -1867,7 +1867,7 @@
       "primary_chain": "bitcoin",
       "protocol": "function-fbtc",
       "tvl_usd": 311183904.24,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1884,7 +1884,7 @@
       "primary_chain": "ethereum",
       "protocol": "coinbase-wrapped-staked-eth",
       "tvl_usd": 310026960.51,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Risk Curators",
@@ -1906,7 +1906,7 @@
       "primary_chain": "multi-chain",
       "protocol": "galaxy-curation",
       "tvl_usd": 308403295.68,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Canonical Bridge",
@@ -1923,7 +1923,7 @@
       "primary_chain": "ethereum",
       "protocol": "mantle-bridge",
       "tvl_usd": 305897234.58,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Prediction Market",
@@ -1940,7 +1940,7 @@
       "primary_chain": "polygon",
       "protocol": "polymarket-international",
       "tvl_usd": 297763759.32,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Liquid Staking",
@@ -1957,7 +1957,7 @@
       "primary_chain": "solana",
       "protocol": "jupiter-staked-sol",
       "tvl_usd": 294193442.95,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Stablecoin Issuer",
@@ -1974,7 +1974,7 @@
       "primary_chain": "ethereum",
       "protocol": "m0",
       "tvl_usd": 292384169.21,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Bridge",
@@ -2002,7 +2002,7 @@
       "primary_chain": "multi-chain",
       "protocol": "solvbtc",
       "tvl_usd": 286410343.24,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Yield Aggregator",
@@ -2025,7 +2025,7 @@
       "primary_chain": "multi-chain",
       "protocol": "cian-yield-layer",
       "tvl_usd": 278118422.89,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -2042,7 +2042,7 @@
       "primary_chain": "bittensor",
       "protocol": "bittensor-dtao",
       "tvl_usd": 262988971.09,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "RWA",
@@ -2062,7 +2062,7 @@
       "primary_chain": "multi-chain",
       "protocol": "re",
       "tvl_usd": 260112843.6,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Onchain Capital Allocator",
@@ -2079,7 +2079,7 @@
       "primary_chain": "ethereum",
       "protocol": "ether.fi-liquid",
       "tvl_usd": 246266690.82,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -2097,7 +2097,7 @@
       "primary_chain": "multi-chain",
       "protocol": "hyperlend-pooled",
       "tvl_usd": 243889605.51,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Crypto Card Issuer",
@@ -2115,7 +2115,7 @@
       "primary_chain": "multi-chain",
       "protocol": "etherfi-cash-liquid",
       "tvl_usd": 238539233.31,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -2132,7 +2132,7 @@
       "primary_chain": "tron",
       "protocol": "sunswap-v2",
       "tvl_usd": 233735333.95,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Onchain Capital Allocator",
@@ -2149,7 +2149,7 @@
       "primary_chain": "ethereum",
       "protocol": "obex",
       "tvl_usd": 229397045.76,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Canonical Bridge",
@@ -2166,7 +2166,7 @@
       "primary_chain": "ethereum",
       "protocol": "world-chain-bridge",
       "tvl_usd": 225941498.79,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Dexs",
@@ -2183,7 +2183,7 @@
       "primary_chain": "solana",
       "protocol": "pumpswap",
       "tvl_usd": 219249372.48,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "OTC Marketplace",
@@ -2200,7 +2200,7 @@
       "primary_chain": "provenance",
       "protocol": "figure-markets-exchange",
       "tvl_usd": 215278055.27,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Lending",
@@ -2217,7 +2217,7 @@
       "primary_chain": "ethereum",
       "protocol": "aave-horizon-rwa",
       "tvl_usd": 211509813.85,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "category": "Basis Trading",
@@ -2241,8 +2241,8 @@
       "primary_chain": "multi-chain",
       "protocol": "bitfi-basis",
       "tvl_usd": 210173178.21,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     }
   ],
-  "updated_at": "2026-12-25T16:56:53Z"
+  "updated_at": "2026-12-25T17:05:25Z"
 }

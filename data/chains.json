@@ -10,7 +10,7 @@
       "dominance_pct": 54.742507,
       "name": "Ethereum",
       "tvl_usd": 33406737178.54,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "base",
@@ -22,7 +22,7 @@
       "dominance_pct": 6.850496,
       "name": "Base",
       "tvl_usd": 4180530238.41,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "solana",
@@ -34,7 +34,7 @@
       "dominance_pct": 6.762692,
       "name": "Solana",
       "tvl_usd": 4126948008.17,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "tron",
@@ -46,7 +46,7 @@
       "dominance_pct": 6.573472,
       "name": "Tron",
       "tvl_usd": 4011476123.1,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "bsc",
@@ -58,7 +58,7 @@
       "dominance_pct": 6.083913,
       "name": "BSC",
       "tvl_usd": 3712721498.42,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "arbitrum",
@@ -70,7 +70,7 @@
       "dominance_pct": 1.81628,
       "name": "Arbitrum",
       "tvl_usd": 1108389142.35,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "polygon",
@@ -82,7 +82,7 @@
       "dominance_pct": 0.97866,
       "name": "Polygon",
       "tvl_usd": 597229613.41,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "avalanche",
@@ -94,7 +94,7 @@
       "dominance_pct": 0.698531,
       "name": "Avalanche",
       "tvl_usd": 426279851.3,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "sui",
@@ -106,7 +106,7 @@
       "dominance_pct": 0.639352,
       "name": "Sui",
       "tvl_usd": 390165962.04,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "aptos",
@@ -118,7 +118,7 @@
       "dominance_pct": 0.043889,
       "name": "Aptos",
       "tvl_usd": 26783191.87,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     },
     {
       "chain": "optimism",
@@ -130,11 +130,11 @@
       "dominance_pct": 0.0,
       "name": "Optimism",
       "tvl_usd": 0.0,
-      "updated_at": "2026-12-25T16:56:53Z"
+      "updated_at": "2026-12-25T17:05:25Z"
     }
   ],
   "count": 11,
   "date": "2026-12-25",
   "total_defi_tvl_usd": 61025223292.16,
-  "updated_at": "2026-12-25T16:56:53Z"
+  "updated_at": "2026-12-25T17:05:25Z"
 }
