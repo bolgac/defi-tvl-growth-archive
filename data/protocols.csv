@@ -1,101 +1,101 @@
 date,protocol,name,category,primary_chain,chains,tvl_usd,delta_1d_usd,delta_7d_usd,change_1d_pct,change_7d_pct,dominance_pct,updated_at
-2026-12-30,lido-liquid-staking,Lido Liquid Staking,Liquid Staking,multi-chain,ethereum|solana|terra|moonriver|moonbeam,15016312419.82,262554657.71,418936018.29,1.779578,2.869941,24.902953,2026-12-30T22:45:46Z
-2026-12-30,aave-v3,Aave V3,Lending,multi-chain,ethereum|base|arbitrum|plasma|monad|avalanche|binance|x-layer|polygon|xdai|optimism|mantle|megaeth|linea|celo|sonic|zksync-era|metis|soneium|fantom|scroll,12802990790.69,145615114.13,282741342.85,1.150437,2.258272,21.232395,2026-12-30T22:45:46Z
-2026-12-30,morpho-blue,Morpho Blue,Lending,multi-chain,ethereum|base|robinhood-chain|stable|arc|arbitrum|x-layer|hyperliquid-l1|monad|pharos|tempo|flare|world-chain|katana|citrea|etherlink|polygon|optimism|morph|unichain|megaeth|celo|plume-mainnet|xdc|tac|sei|klaytn|soneium|avalanche|sonic|binance|rise|0g|ink|lisk|abstract|xdai|linea|fraxtal|scroll|mode|corn|hemi|zircuit|bitlayer|botanix,8788768612.02,65889628.95,208882433.68,0.755366,2.434559,14.575235,2026-12-30T22:45:46Z
-2026-12-30,ssv-network,SSV Network,Staking Pool,ethereum,ethereum,8308126863.04,33827466.58,383535627.14,0.408826,4.839816,13.778142,2026-12-30T22:45:46Z
-2026-12-30,layerzero-v2,LayerZero V2,Bridge,multi-chain,ethereum|arbitrum|apechain|base|tron|flare|binance|solana|citrea|hyperliquid-l1|stable|peaq|polygon|plasma|fraxtal|somnia|gensyn|kava|hemi|avalanche|optimism|tac|zksync-era|sei|fantom|mantle|goat|rsk|metis|manta|celo|chiliz|telos|0g|robinhood-chain|katana|soneium|cronos|linea|vana|sonic|ink|redbelly|berachain|unichain|astar|flow|core|conflux|mode|story|xdai|xdc|lightlink|monad|xpla|plume-mainnet|x-layer|tempo|abstract|blast|scroll|morph|swellchain|taiko|bob|canto|world-chain|hedera|op-bnb|moonriver|lisk|megaeth|harmony|degen|moonbeam|polygon-zkevm|zora|sophon|ethereal|etherlink|codex|kiteai|tomochain|rayls|nibiru|bittensor-evm|zkverify|apex-fusion|irys|klaytn,6958354085.43,16234297.96,-123152817.54,0.233852,-1.739076,11.539688,2026-12-30T22:45:46Z
-2026-12-30,binance-staked-eth,Binance staked ETH,Liquid Staking,multi-chain,ethereum|binance,6119458380.29,134214904.84,215715654.01,2.24243,3.65388,10.148469,2026-12-30T22:45:46Z
-2026-12-30,wbtc,WBTC,Bridge,bitcoin,bitcoin,5753292153.98,101637005.54,196727271.82,1.798358,3.540448,9.541221,2026-12-30T22:45:46Z
-2026-12-30,hyperliquid-bridge,Hyperliquid Bridge,Bridge,multi-chain,hyperliquid-l1|arbitrum,5428805085.3,3342023.24,-55940063.66,0.061599,-1.019921,9.003094,2026-12-30T22:45:46Z
-2026-12-30,coinbase-bridge,Coinbase Bridge,Bridge,multi-chain,bitcoin|ripple|cardano|doge|litecoin,5187616157.58,-31753275.3,3328920562.59,-0.608374,179.099825,8.603108,2026-12-30T22:45:46Z
-2026-12-30,ethena-usde,Ethena USDe,Basis Trading,ethereum,ethereum,5071357227.7,-5984424.15,65409246.03,-0.117865,1.306631,8.410305,2026-12-30T22:45:46Z
-2026-12-30,sky-lending,Sky Lending,CDP,ethereum,ethereum,4380525199.83,-79072899.82,57179881.59,-1.773095,1.322584,7.264634,2026-12-30T22:45:46Z
-2026-12-30,binance-bitcoin,Binance Bitcoin,Bridge,bitcoin,bitcoin,3331253854.13,60550388.64,136371494.4,1.851296,4.268436,5.524529,2026-12-30T22:45:46Z
-2026-12-30,eigencloud,EigenCloud,Restaking,ethereum,ethereum,3267420581.81,51864886.03,84397957.88,1.612937,2.651504,5.418669,2026-12-30T22:45:46Z
-2026-12-30,ether.fi-stake,ether.fi Stake,Liquid Staking,multi-chain,scroll|ethereum|base|arbitrum|berachain|optimism,3134896648.02,81407148.83,133794527.03,2.666037,4.45818,5.198892,2026-12-30T22:45:46Z
-2026-12-30,sparklend,SparkLend,Lending,multi-chain,ethereum|xdai,2960458905.96,68689119.76,120983461.74,2.375332,4.260768,4.909605,2026-12-30T22:45:46Z
-2026-12-30,tenet,TENET,Bridge,ethereum,ethereum,2852725345.28,-50129038.35,-257458219.58,-1.726888,-8.277911,4.730941,2026-12-30T22:45:46Z
-2026-12-30,justlend-strx,JustLend sTRX,Liquid Staking,tron,tron,2842861221.66,459342.02,30707947.29,0.01616,1.091973,4.714582,2026-12-30T22:45:46Z
-2026-12-30,sentora-curator,Sentora Curator,Risk Curators,multi-chain,ethereum|ink|solana|tempo|plasma,2694846060.92,8908567.77,48249309.31,0.331674,1.82307,4.469115,2026-12-30T22:45:46Z
-2026-12-30,justlend-v1,JustLend V1,Lending,tron,tron,2606105757.31,15479192.77,25262130.94,0.597508,0.978832,4.321948,2026-12-30T22:45:46Z
-2026-12-30,arbitrum-bridge,Arbitrum Bridge,Canonical Bridge,ethereum,ethereum,2525064461.08,42823796.14,34082327.97,1.725207,1.368229,4.18755,2026-12-30T22:45:46Z
-2026-12-30,steakhouse-financial,Steakhouse Financial,Risk Curators,multi-chain,base|robinhood-chain|ethereum|arbitrum|solana|x-layer|arc|monad|katana|polygon|unichain|corn,2272905733.66,-19691580.12,-201437.51,-0.85892,-0.008862,3.769372,2026-12-30T22:45:46Z
-2026-12-30,base-bridge,Base Bridge,Canonical Bridge,ethereum,ethereum,2067118610.07,-33956941.68,-50677779.81,-1.616169,-2.392949,3.428096,2026-12-30T22:45:46Z
-2026-12-30,polygon-bridge,Polygon Bridge,Canonical Bridge,ethereum,ethereum,1923253490.18,5230499.96,6817908.39,0.272703,0.35576,3.189511,2026-12-30T22:45:46Z
-2026-12-30,maple,Maple,Lending,multi-chain,ethereum|bitcoin|ripple|hyperliquid-l1|solana,1792070113.43,9105657.93,19083632.34,0.510703,1.076355,2.971957,2026-12-30T22:45:46Z
-2026-12-30,ccip,CCIP,Bridge,multi-chain,ethereum|solana|avalanche|hyperliquid-l1|base|arbitrum|bittensor-evm|0g|ronin|pharos|optimism|binance|bob|world-chain|astar|zksync-era|polygon|linea|hashkey-chain|sonic|shibarium,1715121586.47,3689944.48,2110999.92,0.215606,0.123233,2.844346,2026-12-30T22:45:46Z
-2026-12-30,justcryptos,JustCryptos,Bridge,tron,tron,1612503077.22,21332082.24,43048806.86,1.340653,2.742916,2.674164,2026-12-30T22:45:46Z
-2026-12-30,spark-savings,Spark Savings,Yield,multi-chain,ethereum|arbitrum|x-layer|robinhood-chain|base|optimism|unichain|avalanche,1560508050.84,-11669859.23,154625953.99,-0.742273,10.998501,2.587936,2026-12-30T22:45:46Z
-2026-12-30,hyperliquid-earn,Hyperliquid Earn,Lending,hyperliquid-l1,hyperliquid-l1,1506247093.96,2843217.89,-62662311.29,0.189119,-3.994004,2.49795,2026-12-30T22:45:46Z
-2026-12-30,falcon-finance,Falcon Finance,Basis Trading,ethereum,ethereum,1457853073.55,421546.19,804039.15,0.028924,0.055183,2.417694,2026-12-30T22:45:46Z
-2026-12-30,gauntlet,Gauntlet,Risk Curators,multi-chain,base|binance|ethereum|arbitrum|arc|stable|morph|x-layer|solana|hyperliquid-l1|polygon|optimism|unichain|katana|tempo,1369128114.48,29280641.61,39994196.67,2.185371,3.009042,2.270553,2026-12-30T22:45:46Z
-2026-12-30,spark-liquidity-layer,Spark Liquidity Layer,Onchain Capital Allocator,multi-chain,ethereum|x-layer|base|arbitrum|optimism|avalanche|unichain|robinhood-chain,1357282589.22,60877314.0,46681722.29,4.695855,3.561857,2.250908,2026-12-30T22:45:46Z
-2026-12-30,veda,Veda,Onchain Capital Allocator,multi-chain,ink|ethereum|optimism|monad|plasma|hyperliquid-l1|base|arbitrum|berachain|sonic|binance|bob|scroll,1333325445.16,13199907.5,27160576.52,0.999898,2.079414,2.211178,2026-12-30T22:45:46Z
-2026-12-30,grove-finance,Grove Finance,Onchain Capital Allocator,multi-chain,ethereum|avalanche|base|plume-mainnet|robinhood-chain,1280090546.54,70206210.9,200769220.27,5.802721,18.601432,2.122894,2026-12-30T22:45:46Z
-2026-12-30,obol,Obol,Staking Pool,ethereum,ethereum,1219706776.47,36883921.4,109259187.27,3.118296,9.839203,2.022754,2026-12-30T22:45:46Z
-2026-12-30,uniswap-v3,Uniswap V3,Dexs,multi-chain,ethereum|base|arbitrum|robinhood-chain|x-layer|binance|arc|polygon|avalanche|unichain|plasma|optimism|celo|ink|monad|rsk|xdai|world-chain|etherlink|mantle|zksync-era|filecoin|xdc|nibiru|bob|hemi|lens|elysium-kinetiq|linea|redbelly|boba|telos|taiko|sonic|sei|goat|manta|tempo|0g|lightlink|megaeth|scroll|blast|lisk|saga,1128583147.46,3162707.62,23697750.17,0.281025,2.144815,1.871635,2026-12-30T22:45:46Z
-2026-12-30,aave-v4,Aave V4,Lending,multi-chain,ethereum|arc|avalanche|base,1039536696.72,10707446.85,32791628.83,1.040741,3.257193,1.723961,2026-12-30T22:45:46Z
-2026-12-30,pancake-amm,Pancake AMM,Dexs,multi-chain,binance|ethereum|arbitrum|aptos|base|op-bnb|robinhood-chain|zksync-era|linea|monad|polygon-zkevm,1007974366.12,-7152942.32,-15324547.9,-0.704635,-1.497563,1.671618,2026-12-30T22:45:46Z
-2026-12-30,usdd-smart-allocator,USDD Smart Allocator,Onchain Capital Allocator,multi-chain,ethereum|plasma,986751468.78,188040.26,,0.01906,,1.636422,2026-12-30T22:45:46Z
-2026-12-30,usdd,USDD,CDP,multi-chain,tron|ethereum|binance,958231020.54,2971650.48,36522793.53,0.311083,3.962511,1.589124,2026-12-30T22:45:46Z
-2026-12-30,compound-v3,Compound V3,Lending,multi-chain,ethereum|arbitrum|base|optimism|polygon|unichain|linea|mantle|ronin|scroll,950357961.59,4153595.17,-13920805.58,0.438974,-1.443649,1.576067,2026-12-30T22:45:46Z
-2026-12-30,unit,Unit,Bridge,multi-chain,bitcoin|zcash|ethereum|solana|plasma|monad|base|avalanche,924273972.63,33474581.52,72359811.78,3.757814,8.493791,1.53281,2026-12-30T22:45:46Z
-2026-12-30,jupiter-lend,Jupiter Lend,Lending,solana,solana,922649575.23,-23216763.13,26965297.92,-2.45455,3.010581,1.530116,2026-12-30T22:45:46Z
-2026-12-30,uniswap-v4,Uniswap V4,Dexs,multi-chain,ethereum|base|robinhood-chain|binance|monad|arbitrum|elysium-kinetiq|polygon|avalanche|ink|unichain|x-layer|arc|soneium|tempo|linea|optimism|celo|world-chain|megaeth|hyperliquid-l1|zora|blast,915466708.78,-112647.17,23548993.98,-0.012303,2.640265,1.518204,2026-12-30T22:45:46Z
-2026-12-30,concrete,Concrete,Onchain Capital Allocator,multi-chain,ethereum|stable|arbitrum|berachain|katana,910484694.0,12597167.64,18506074.06,1.402978,2.074722,1.509942,2026-12-30T22:45:46Z
-2026-12-30,curve-dex,Curve DEX,Dexs,multi-chain,ethereum|etherlink|fraxtal|polygon|arbitrum|base|plasma|monad|avalanche|xdai|optimism|x-layer|hyperliquid-l1|celo|sonic|kava|binance|aurora|xdc|fantom|plume-mainnet|tac|taiko|stable|robinhood-chain|ink|unichain|moonbeam|mantle|corn|arc|harmony,860239962.75,3380144.94,1587115.41,0.394481,0.184838,1.426616,2026-12-30T22:45:46Z
-2026-12-30,kamino-lend,Kamino Lend,Lending,solana,solana,847617310.92,-7496474.81,-20922705.67,-0.876664,-2.408951,1.405683,2026-12-30T22:45:46Z
-2026-12-30,portal,Portal,Bridge,multi-chain,ethereum|solana|binance|polygon|near|avalanche|sui|base|arbitrum|algorand|optimism|aptos|celo|klaytn|terra|oasis|aurora|fantom|karura|acala|moonbeam|terra2|injective|xpla,845392666.94,-1141702.99,-21988468.14,-0.134868,-2.535041,1.401994,2026-12-30T22:45:46Z
-2026-12-30,venus-core-pool,Venus Core Pool,Lending,multi-chain,binance|ethereum|arbitrum|zksync-era|base|unichain|optimism|op-bnb,759398615.71,41002125.74,1229249.77,5.707451,0.162134,1.259382,2026-12-30T22:45:46Z
-2026-12-30,sanctum-validator-lsts,Sanctum Validator LSTs,Liquid Staking,solana,solana,753312763.83,3527460.75,-11032303.38,0.470463,-1.443367,1.249289,2026-12-30T22:45:46Z
-2026-12-30,optimism-bridge,Optimism Bridge,Canonical Bridge,multi-chain,ethereum|base|pgn,741603837.49,-13766589.08,-42138769.43,-1.822495,-5.376608,1.229871,2026-12-30T22:45:46Z
-2026-12-30,rocket-pool,Rocket Pool,Liquid Staking,ethereum,ethereum,718243284.74,7959271.39,3350897.16,1.120576,0.468727,1.19113,2026-12-30T22:45:46Z
-2026-12-30,raydium-amm,Raydium AMM,Dexs,solana,solana,663271629.16,-1475643.11,3235551.21,-0.221986,0.490208,1.099965,2026-12-30T22:45:46Z
-2026-12-30,upshift,Upshift,Onchain Capital Allocator,multi-chain,ethereum|stellar|avalanche|monad|flare|hyperliquid-l1|solana|sui|fluent|plasma|base|citrea|binance|mezo|ink,646803581.99,12623747.25,18116796.76,1.990563,2.881689,1.072655,2026-12-30T22:45:46Z
-2026-12-30,lista-lending,Lista Lending,Lending,multi-chain,binance|ethereum|robinhood-chain,620159795.68,-817285.66,-197191.61,-0.131613,-0.031787,1.028469,2026-12-30T22:45:46Z
-2026-12-30,fluid-lending,Fluid Lending,Lending,multi-chain,ethereum|arbitrum|sui|plasma|base|polygon,611054282.77,-1669232.64,11545711.88,-0.272428,1.925863,1.013368,2026-12-30T22:45:46Z
-2026-12-30,uniswap-v2,Uniswap V2,Dexs,multi-chain,ethereum|base|polygon|robinhood-chain|arbitrum|binance|x-layer|world-chain|optimism|monad|arc|avalanche|tempo|unichain|zora|elysium-kinetiq|ink|celo,608175582.2,13863626.45,20451638.08,2.332719,3.479803,1.008594,2026-12-30T22:45:46Z
-2026-12-30,jito-liquid-staking,Jito Liquid Staking,Liquid Staking,solana,solana,571241883.88,-3989315.76,-11512282.53,-0.693515,-1.975496,0.947344,2026-12-30T22:45:46Z
-2026-12-30,stakewise-v3,StakeWise V3,Liquid Staking,multi-chain,ethereum|xdai,552931203.57,12059545.34,20848888.02,2.22965,3.918358,0.916977,2026-12-30T22:45:46Z
-2026-12-30,jupiter-perpetual-exchange,Jupiter Perpetual Exchange,Derivatives,solana,solana,545962942.91,1430506.83,-464194.5,0.262704,-0.084951,0.905421,2026-12-30T22:45:46Z
-2026-12-30,kinetiq-khype,Kinetiq kHYPE,Liquid Staking,hyperliquid-l1,hyperliquid-l1,538934724.37,-17531005.64,-60565897.97,-3.15042,-10.102725,0.893766,2026-12-30T22:45:46Z
-2026-12-30,binance-staked-sol,Binance Staked SOL,Liquid Staking,solana,solana,524686949.59,5203073.22,16346066.28,1.001585,3.215572,0.870137,2026-12-30T22:45:46Z
-2026-12-30,lighter-bridge,Lighter Bridge,Bridge,multi-chain,ethereum|arbitrum,511741982.22,-10514818.79,-6976890.72,-2.013343,-1.345023,0.848669,2026-12-30T22:45:46Z
-2026-12-30,kraken-bitcoin,Kraken Bitcoin,Bridge,bitcoin,bitcoin,509271562.95,-87479083.2,-76797008.15,-14.659236,-13.103758,0.844573,2026-12-30T22:45:46Z
-2026-12-30,pendle-v2,Pendle V2,Yield,multi-chain,ethereum|x-layer|monad|arbitrum|binance|hyperliquid-l1|base|plasma|sonic|mantle|robinhood-chain|avalanche|berachain|optimism,469676729.9,-191190.39,5603925.39,-0.04069,1.207553,0.778909,2026-12-30T22:45:46Z
-2026-12-30,rocketswap-anubis-v2,RocketSwap Anubis V2,Dexs,anubis,anubis,469004831.93,2116776.68,15595694.16,0.45338,3.439651,0.777794,2026-12-30T22:45:46Z
-2026-12-30,nonce-capital,Nonce Capital,Risk Curators,multi-chain,optimism|ethereum,464433649.12,6773528.98,10249869.49,1.480035,2.256767,0.770214,2026-12-30T22:45:46Z
-2026-12-30,aster-bridge,Aster Bridge,Bridge,multi-chain,binance|ethereum|arbitrum|solana|scroll,456584556.75,-21376607.38,5951848.63,-4.472457,1.320776,0.757197,2026-12-30T22:45:46Z
-2026-12-30,merlins-seal,Merlins Seal,Bridge,multi-chain,bitcoin|ethereum|arbitrum|zkfair,454823382.4,1502032.02,15988926.31,0.331339,3.643498,0.754276,2026-12-30T22:45:46Z
-2026-12-30,pancake-amm-v3,Pancake AMM V3,Dexs,multi-chain,binance|ethereum|base|robinhood-chain|solana|arbitrum|monad|zksync-era|linea|op-bnb|polygon-zkevm,444820035.53,-535391.84,-67435361.38,-0.120217,-13.164402,0.737687,2026-12-30T22:45:46Z
-2026-12-30,defi-saver-asset-management,Defi Saver Asset Management,CDP Manager,multi-chain,ethereum|arbitrum|optimism|base,442122117.72,8831848.83,15333045.74,2.038322,3.592652,0.733212,2026-12-30T22:45:46Z
-2026-12-30,lista-liquid-staking,Lista Liquid Staking,Liquid Staking,binance,binance,435051395.5,-3059399.83,-1130547.86,-0.698316,-0.259192,0.721486,2026-12-30T22:45:46Z
-2026-12-30,kelp,Kelp,Liquid Restaking,ethereum,ethereum,426015009.73,6569166.59,3820602.32,1.566154,0.904939,0.7065,2026-12-30T22:45:46Z
-2026-12-30,huma,Huma,RWA,multi-chain,solana|ethereum|stellar|monad,417746433.52,-10595084.08,9743186.26,-2.473513,2.388017,0.692788,2026-12-30T22:45:46Z
-2026-12-30,liquid-collective,Liquid Collective,Liquid Staking,ethereum,ethereum,379434715.57,8442891.55,13597303.94,2.275762,3.716761,0.629252,2026-12-30T22:45:46Z
-2026-12-30,robinhood-chain-bridge,Robinhood Chain Bridge,Canonical Bridge,ethereum,ethereum,354414813.72,-2174011.53,-5892781.08,-0.609669,-1.635486,0.587759,2026-12-30T22:45:46Z
-2026-12-30,tornado-cash,Tornado Cash,Privacy,multi-chain,ethereum|binance|arbitrum|xdai|avalanche|polygon|optimism|ethereumclassic,354190576.73,5521703.24,-5297898.78,1.583652,-1.473733,0.587387,2026-12-30T22:45:46Z
-2026-12-30,meth-protocol,mETH Protocol,Liquid Staking,ethereum,ethereum,352581805.1,8095746.84,12643785.73,2.350094,3.719439,0.584719,2026-12-30T22:45:46Z
-2026-12-30,ethena-usdtb,Ethena USDtb,RWA,multi-chain,ethereum|solana,335410440.19,-49736.58,-95892.84,-0.014826,-0.028582,0.556242,2026-12-30T22:45:46Z
-2026-12-30,etherfi-borrowing-market,EtherFi Borrowing Market,Lending,multi-chain,optimism|scroll,329993544.91,1723084.68,17119102.17,0.524898,5.471557,0.547259,2026-12-30T22:45:46Z
-2026-12-30,coinbase-wrapped-staked-eth,Coinbase Wrapped Staked ETH,Liquid Staking,ethereum,ethereum,310988027.34,7152089.39,11305574.74,2.353931,3.772518,0.51574,2026-12-30T22:45:46Z
-2026-12-30,polymarket-international,Polymarket International,Prediction Market,polygon,polygon,305880271.61,476488.3,11645064.41,0.156019,3.95774,0.50727,2026-12-30T22:45:46Z
-2026-12-30,galaxy-curation,Galaxy Curation,Risk Curators,multi-chain,stable|arc|ethereum|solana|base|robinhood-chain,305031730.77,108564.35,-3168147.93,0.035604,-1.027952,0.505863,2026-12-30T22:45:46Z
-2026-12-30,function-fbtc,Function FBTC,Bridge,bitcoin,bitcoin,304313419.97,2067712.78,4767424.87,0.684117,1.59155,0.504671,2026-12-30T22:45:46Z
-2026-12-30,mantle-bridge,Mantle Bridge,Canonical Bridge,ethereum,ethereum,302318980.77,5292505.83,7364643.94,1.78183,2.496876,0.501364,2026-12-30T22:45:46Z
-2026-12-30,convex-finance,Convex Finance,Yield,multi-chain,ethereum|fraxtal|arbitrum|polygon,300503166.21,981563.45,-3512182.21,0.32771,-1.155265,0.498352,2026-12-30T22:45:46Z
-2026-12-30,m0,M0,Stablecoin Issuer,ethereum,ethereum,291655686.08,1102663.35,-1206462.73,0.379505,-0.411956,0.48368,2026-12-30T22:45:46Z
-2026-12-30,cian-yield-layer,CIAN Yield Layer,Yield Aggregator,multi-chain,mantle|ethereum|arbitrum|optimism|base|binance|scroll,284059619.28,1699047.42,15880620.73,0.60173,5.92165,0.471083,2026-12-30T22:45:46Z
-2026-12-30,solvbtc,SolvBTC,Bridge,multi-chain,bitcoin|ethereum|binance|solana|base|arbitrum|x-layer|mantle|polygon|merlin|avalanche|bob,283737158.36,5576985.67,9457766.9,2.004955,3.448224,0.470548,2026-12-30T22:45:46Z
-2026-12-30,jupiter-staked-sol,Jupiter Staked SOL,Liquid Staking,solana,solana,282036522.32,-1118432.9,-4463314.3,-0.39499,-1.557877,0.467727,2026-12-30T22:45:46Z
-2026-12-30,etherfi-cash-liquid,EtherFi Cash Liquid,Crypto Card Issuer,multi-chain,optimism|scroll,263630579.9,2704855.49,28545631.95,1.036638,12.142688,0.437203,2026-12-30T22:45:46Z
-2026-12-30,re,Re,RWA,multi-chain,ethereum|base|arbitrum|avalanche,249711733.54,10025178.41,-15829349.3,4.18262,-5.961168,0.41412,2026-12-30T22:45:46Z
-2026-12-30,ether.fi-liquid,ether.fi Liquid,Onchain Capital Allocator,ethereum,ethereum,245457213.03,5915221.9,2317101.99,2.469388,0.95299,0.407065,2026-12-30T22:45:46Z
-2026-12-30,bittensor-dtao,Bittensor dTAO,Dexs,bittensor,bittensor,235841311.5,-36984541.44,-23390955.12,-13.556099,-9.023165,0.391118,2026-12-30T22:45:46Z
-2026-12-30,sunswap-v2,SUNSwap V2,Dexs,tron,tron,234619795.59,1956900.96,4793060.24,0.841089,2.08551,0.389092,2026-12-30T22:45:46Z
-2026-12-30,obex,Obex,Onchain Capital Allocator,ethereum,ethereum,229531221.53,23608.66,240360.14,0.010287,0.104828,0.380653,2026-12-30T22:45:46Z
-2026-12-30,hyperlend-pooled,HyperLend Pooled,Lending,multi-chain,hyperliquid-l1|elysium-kinetiq,222932031.19,1159042.68,-18732504.14,0.522626,-7.751449,0.369709,2026-12-30T22:45:46Z
-2026-12-30,world-chain-bridge,World Chain Bridge,Canonical Bridge,ethereum,ethereum,219196207.18,8178106.82,-8217502.14,3.875548,-3.613459,0.363514,2026-12-30T22:45:46Z
-2026-12-30,pumpswap,PumpSwap,Dexs,solana,solana,212070284.87,1313845.91,2039287.74,0.623395,0.970946,0.351696,2026-12-30T22:45:46Z
-2026-12-30,aave-horizon-rwa,Aave Horizon RWA,Lending,ethereum,ethereum,211255278.79,-342636.13,-1150405.87,-0.161928,-0.541608,0.350344,2026-12-30T22:45:46Z
-2026-12-30,bitfi-basis,BitFi Basis,Basis Trading,multi-chain,binance|pharos|ethereum|base|solana|bitlayer|hemi|core,205627025.91,1617132.78,4539044.94,0.792674,2.257243,0.34101,2026-12-30T22:45:46Z
+2026-12-31,lido-liquid-staking,Lido Liquid Staking,Liquid Staking,multi-chain,ethereum|solana|terra|moonriver|moonbeam,15312103920.4,295791500.58,443000605.19,1.969801,2.979336,25.208538,2026-12-31T22:45:52Z
+2026-12-31,aave-v3,Aave V3,Lending,multi-chain,ethereum|base|arbitrum|plasma|monad|avalanche|binance|x-layer|polygon|xdai|optimism|mantle|megaeth|linea|celo|sonic|zksync-era|metis|soneium|fantom|scroll,12883728563.75,110533237.7,168722244.38,0.865353,1.326954,21.210668,2026-12-31T22:45:52Z
+2026-12-31,morpho-blue,Morpho Blue,Lending,multi-chain,ethereum|base|robinhood-chain|stable|arc|arbitrum|x-layer|hyperliquid-l1|pharos|monad|tempo|flare|world-chain|katana|citrea|etherlink|polygon|optimism|morph|unichain|megaeth|celo|plume-mainnet|xdc|tac|sei|klaytn|soneium|avalanche|sonic|binance|rise|0g|ink|lisk|abstract|xdai|linea|fraxtal|scroll|mode|corn|hemi|zircuit|bitlayer|botanix,8896247928.79,148381133.82,211732472.73,1.696198,2.438046,14.646021,2026-12-31T22:45:52Z
+2026-12-31,ssv-network,SSV Network,Staking Pool,ethereum,ethereum,8476167368.94,168040505.9,115662123.06,2.022604,1.383435,13.954437,2026-12-31T22:45:52Z
+2026-12-31,layerzero-v2,LayerZero V2,Bridge,multi-chain,ethereum|arbitrum|apechain|base|tron|flare|binance|solana|citrea|hyperliquid-l1|stable|peaq|polygon|plasma|somnia|fraxtal|gensyn|kava|hemi|avalanche|optimism|tac|zksync-era|sei|fantom|mantle|goat|rsk|metis|manta|chiliz|celo|telos|0g|robinhood-chain|katana|soneium|cronos|linea|vana|sonic|redbelly|ink|berachain|unichain|astar|flow|core|conflux|mode|story|plume-mainnet|xdai|xdc|lightlink|monad|xpla|x-layer|tempo|abstract|blast|scroll|morph|swellchain|taiko|bob|canto|world-chain|hedera|op-bnb|moonriver|lisk|megaeth|harmony|degen|moonbeam|polygon-zkevm|zora|sophon|ethereal|etherlink|codex|kiteai|tomochain|rayls|apex-fusion|nibiru|zkverify|irys|bittensor-evm|klaytn,6945062285.46,6631469.05,-167953978.29,0.095576,-2.36122,11.433756,2026-12-31T22:45:52Z
+2026-12-31,binance-staked-eth,Binance staked ETH,Liquid Staking,multi-chain,ethereum|binance,6182516669.55,105618892.35,221129099.84,1.73804,3.709356,10.178366,2026-12-31T22:45:52Z
+2026-12-31,wbtc,WBTC,Bridge,bitcoin,bitcoin,5800556337.43,113704525.72,113065291.0,1.999428,1.987964,9.54954,2026-12-31T22:45:52Z
+2026-12-31,hyperliquid-bridge,Hyperliquid Bridge,Bridge,multi-chain,hyperliquid-l1|arbitrum,5407987383.36,-19611044.91,-59015259.62,-0.361321,-1.079481,8.903248,2026-12-31T22:45:52Z
+2026-12-31,coinbase-bridge,Coinbase Bridge,Bridge,multi-chain,bitcoin|ripple|cardano|doge|litecoin,5229600335.55,-10593961.83,212837368.27,-0.202167,4.242524,8.609567,2026-12-31T22:45:52Z
+2026-12-31,ethena-usde,Ethena USDe,Basis Trading,ethereum,ethereum,5080573096.04,-1566568.45,23195069.07,-0.030825,0.458638,8.364221,2026-12-31T22:45:52Z
+2026-12-31,sky-lending,Sky Lending,CDP,ethereum,ethereum,4311992330.4,-61459455.39,-30374764.46,-1.405285,-0.699498,7.098895,2026-12-31T22:45:52Z
+2026-12-31,binance-bitcoin,Binance Bitcoin,Bridge,bitcoin,bitcoin,3358760785.72,66562831.9,58937586.44,2.021836,1.786083,5.529576,2026-12-31T22:45:52Z
+2026-12-31,eigencloud,EigenCloud,Restaking,ethereum,ethereum,3328912576.72,61491994.91,112218815.39,1.881974,3.488638,5.480437,2026-12-31T22:45:52Z
+2026-12-31,ether.fi-stake,ether.fi Stake,Liquid Staking,multi-chain,scroll|ethereum|base|arbitrum|berachain|optimism,3174695958.18,63126307.53,151180508.09,2.028761,5.000157,5.226548,2026-12-31T22:45:52Z
+2026-12-31,sparklend,SparkLend,Lending,multi-chain,ethereum|xdai,3000451690.0,35090194.25,133100318.02,1.183336,4.641926,4.939687,2026-12-31T22:45:52Z
+2026-12-31,justlend-strx,JustLend sTRX,Liquid Staking,tron,tron,2840221508.57,-466013.92,5331860.99,-0.016405,0.18808,4.675898,2026-12-31T22:45:52Z
+2026-12-31,tenet,TENET,Bridge,ethereum,ethereum,2827073520.76,-28372984.35,-246602509.71,-0.993644,-8.023048,4.654252,2026-12-31T22:45:52Z
+2026-12-31,sentora-curator,Sentora Curator,Risk Curators,multi-chain,ethereum|ink|solana|tempo|plasma,2703141512.16,9800078.74,32728955.35,0.363863,1.225614,4.450221,2026-12-31T22:45:52Z
+2026-12-31,justlend-v1,JustLend V1,Lending,tron,tron,2617561434.47,23279791.37,10441303.23,0.89735,0.400492,4.309329,2026-12-31T22:45:52Z
+2026-12-31,arbitrum-bridge,Arbitrum Bridge,Canonical Bridge,ethereum,ethereum,2533583047.47,31524094.55,21701655.36,1.259926,0.86396,4.171074,2026-12-31T22:45:52Z
+2026-12-31,steakhouse-financial,Steakhouse Financial,Risk Curators,multi-chain,base|robinhood-chain|ethereum|arbitrum|solana|x-layer|arc|monad|katana|polygon|unichain|corn,2278597361.05,4149090.24,9063942.7,0.182422,0.399375,3.751288,2026-12-31T22:45:52Z
+2026-12-31,base-bridge,Base Bridge,Canonical Bridge,ethereum,ethereum,2040274276.01,-4246986.54,-62158548.88,-0.207725,-2.956506,3.358933,2026-12-31T22:45:52Z
+2026-12-31,polygon-bridge,Polygon Bridge,Canonical Bridge,ethereum,ethereum,1926424362.42,10748220.88,-204731.09,0.561067,-0.010626,3.1715,2026-12-31T22:45:52Z
+2026-12-31,maple,Maple,Lending,multi-chain,ethereum|bitcoin|ripple|hyperliquid-l1|solana,1805393290.32,11540837.82,18495815.06,0.643355,1.03508,2.972245,2026-12-31T22:45:52Z
+2026-12-31,ccip,CCIP,Bridge,multi-chain,ethereum|solana|avalanche|hyperliquid-l1|base|arbitrum|bittensor-evm|0g|ronin|pharos|optimism|binance|bob|world-chain|astar|zksync-era|polygon|linea|hashkey-chain|sonic|shibarium,1718711832.94,3516613.18,2208766.42,0.205027,0.128678,2.82954,2026-12-31T22:45:52Z
+2026-12-31,justcryptos,JustCryptos,Bridge,tron,tron,1640196351.49,25390859.13,37224007.6,1.572379,2.322187,2.700279,2026-12-31T22:45:52Z
+2026-12-31,hyperliquid-earn,Hyperliquid Earn,Lending,hyperliquid-l1,hyperliquid-l1,1597213081.66,90965987.7,54512357.99,6.039247,3.533567,2.629515,2026-12-31T22:45:52Z
+2026-12-31,spark-savings,Spark Savings,Yield,multi-chain,ethereum|arbitrum|x-layer|robinhood-chain|base|optimism|unichain|avalanche,1560089403.87,-387809.41,171302117.87,-0.024852,12.334655,2.568398,2026-12-31T22:45:52Z
+2026-12-31,falcon-finance,Falcon Finance,Basis Trading,ethereum,ethereum,1457988560.87,217416.6,128937.56,0.014914,0.008844,2.400308,2026-12-31T22:45:52Z
+2026-12-31,spark-liquidity-layer,Spark Liquidity Layer,Onchain Capital Allocator,multi-chain,ethereum|x-layer|arbitrum|base|robinhood-chain|optimism|avalanche|unichain,1367562402.07,10279812.85,105069331.28,0.757382,8.322369,2.251438,2026-12-31T22:45:52Z
+2026-12-31,gauntlet,Gauntlet,Risk Curators,multi-chain,base|binance|ethereum|arbitrum|arc|stable|morph|x-layer|solana|hyperliquid-l1|polygon|optimism|unichain|katana|tempo,1363800369.34,-2690832.0,30736872.06,-0.196915,2.305732,2.245244,2026-12-31T22:45:52Z
+2026-12-31,veda,Veda,Onchain Capital Allocator,multi-chain,ink|ethereum|optimism|monad|plasma|hyperliquid-l1|base|arbitrum|berachain|sonic|binance|bob|scroll,1353191098.11,19241947.01,25492979.45,1.44248,1.920089,2.227778,2026-12-31T22:45:52Z
+2026-12-31,grove-finance,Grove Finance,Onchain Capital Allocator,multi-chain,ethereum|avalanche|base|plume-mainnet|robinhood-chain,1330115593.68,50025047.14,220770559.7,3.90793,19.900982,2.189789,2026-12-31T22:45:52Z
+2026-12-31,obol,Obol,Staking Pool,ethereum,ethereum,1256494043.92,45930228.26,121825059.9,3.794119,10.736617,2.068584,2026-12-31T22:45:52Z
+2026-12-31,uniswap-v3,Uniswap V3,Dexs,multi-chain,ethereum|base|arbitrum|robinhood-chain|x-layer|binance|arc|polygon|avalanche|unichain|plasma|optimism|celo|ink|monad|rsk|xdai|world-chain|etherlink|mantle|zksync-era|filecoin|xdc|nibiru|bob|hemi|lens|elysium-kinetiq|linea|redbelly|boba|telos|taiko|sonic|sei|goat|manta|tempo|0g|lightlink|megaeth|scroll|blast|lisk|saga,1141304190.84,12721043.38,13918756.27,1.127169,1.234605,1.878946,2026-12-31T22:45:52Z
+2026-12-31,aave-v4,Aave V4,Lending,multi-chain,ethereum|arc|avalanche|base,1059683816.11,22755414.63,35065371.98,2.194502,3.422286,1.744573,2026-12-31T22:45:52Z
+2026-12-31,pancake-amm,Pancake AMM,Dexs,multi-chain,binance|ethereum|arbitrum|aptos|base|op-bnb|robinhood-chain|zksync-era|linea|monad|polygon-zkevm,1006727034.96,5802352.23,-17491009.35,0.579699,-1.707743,1.657389,2026-12-31T22:45:52Z
+2026-12-31,usdd-smart-allocator,USDD Smart Allocator,Onchain Capital Allocator,multi-chain,ethereum|plasma,986732772.03,31469.49,,0.003189,,1.624472,2026-12-31T22:45:52Z
+2026-12-31,usdd,USDD,CDP,multi-chain,tron|ethereum|binance,961893954.6,5355322.23,15121995.71,0.559865,1.597216,1.58358,2026-12-31T22:45:52Z
+2026-12-31,compound-v3,Compound V3,Lending,multi-chain,ethereum|arbitrum|base|optimism|polygon|unichain|linea|mantle|ronin|scroll,953089854.92,2731893.33,-21573209.21,0.287459,-2.213402,1.569086,2026-12-31T22:45:52Z
+2026-12-31,unit,Unit,Bridge,multi-chain,bitcoin|zcash|ethereum|solana|plasma|monad|base|avalanche,944840342.43,29889053.46,76303081.51,3.266737,8.78524,1.555504,2026-12-31T22:45:52Z
+2026-12-31,jupiter-lend,Jupiter Lend,Lending,solana,solana,922362910.05,1183317.07,29397638.34,0.128457,3.292137,1.518499,2026-12-31T22:45:52Z
+2026-12-31,concrete,Concrete,Onchain Capital Allocator,multi-chain,ethereum|stable|arbitrum|berachain|katana,920737797.37,10215720.1,18096699.85,1.121963,2.004861,1.515824,2026-12-31T22:45:52Z
+2026-12-31,uniswap-v4,Uniswap V4,Dexs,multi-chain,ethereum|robinhood-chain|base|binance|monad|arbitrum|elysium-kinetiq|polygon|avalanche|ink|unichain|x-layer|arc|soneium|tempo|linea|optimism|celo|world-chain|megaeth|hyperliquid-l1|zora|blast,917083474.92,-3560038.38,-4579959.11,-0.38669,-0.496923,1.509808,2026-12-31T22:45:52Z
+2026-12-31,curve-dex,Curve DEX,Dexs,multi-chain,ethereum|etherlink|fraxtal|polygon|arbitrum|base|plasma|monad|avalanche|xdai|optimism|x-layer|hyperliquid-l1|celo|sonic|binance|kava|aurora|xdc|fantom|plume-mainnet|tac|taiko|stable|robinhood-chain|ink|unichain|moonbeam|mantle|corn|arc|harmony,862799813.3,948820.99,277871.31,0.110091,0.032216,1.42044,2026-12-31T22:45:52Z
+2026-12-31,portal,Portal,Bridge,multi-chain,ethereum|solana|binance|polygon|near|avalanche|sui|base|arbitrum|algorand|optimism|aptos|celo|klaytn|terra|oasis|aurora|fantom|karura|acala|moonbeam|terra2|injective|xpla,855923424.09,10530757.15,-24377445.86,1.245665,-2.769218,1.409119,2026-12-31T22:45:52Z
+2026-12-31,kamino-lend,Kamino Lend,Lending,solana,solana,853280237.4,7368633.13,-6821578.5,0.871088,-0.793113,1.404768,2026-12-31T22:45:52Z
+2026-12-31,venus-core-pool,Venus Core Pool,Lending,multi-chain,binance|ethereum|arbitrum|zksync-era|base|unichain|optimism|op-bnb,763793748.52,9026714.39,-5250024.88,1.19596,-0.682669,1.257445,2026-12-31T22:45:52Z
+2026-12-31,sanctum-validator-lsts,Sanctum Validator LSTs,Liquid Staking,solana,solana,754170761.58,6111221.89,-5955714.35,0.816943,-0.783516,1.241602,2026-12-31T22:45:52Z
+2026-12-31,optimism-bridge,Optimism Bridge,Canonical Bridge,multi-chain,ethereum|base|pgn,736781908.87,-1374644.18,-53124271.89,-0.186227,-6.72539,1.212975,2026-12-31T22:45:52Z
+2026-12-31,rocket-pool,Rocket Pool,Liquid Staking,ethereum,ethereum,731419233.67,11990561.9,13208465.57,1.666678,1.839079,1.204146,2026-12-31T22:45:52Z
+2026-12-31,raydium-amm,Raydium AMM,Dexs,solana,solana,667543929.62,-6618741.69,-22369877.97,-0.981772,-3.242416,1.098987,2026-12-31T22:45:52Z
+2026-12-31,upshift,Upshift,Onchain Capital Allocator,multi-chain,ethereum|stellar|avalanche|monad|flare|hyperliquid-l1|solana|sui|fluent|plasma|base|citrea|binance|mezo|ink,646391232.52,-412349.47,27472011.96,-0.063752,4.438707,1.064163,2026-12-31T22:45:52Z
+2026-12-31,lista-lending,Lista Lending,Lending,multi-chain,binance|ethereum|robinhood-chain,618890890.7,-1425649.1,-8209866.16,-0.229826,-1.309178,1.018889,2026-12-31T22:45:52Z
+2026-12-31,uniswap-v2,Uniswap V2,Dexs,multi-chain,ethereum|base|polygon|robinhood-chain|arbitrum|binance|x-layer|world-chain|optimism|arc|monad|avalanche|tempo|unichain|zora|elysium-kinetiq|ink|celo,610368294.56,2489428.35,9739658.15,0.409527,1.621577,1.004858,2026-12-31T22:45:52Z
+2026-12-31,fluid-lending,Fluid Lending,Lending,multi-chain,ethereum|arbitrum|sui|plasma|base|polygon,601369139.37,-9525340.31,-2920196.81,-1.559245,-0.483245,0.990043,2026-12-31T22:45:52Z
+2026-12-31,kinetiq-khype,Kinetiq kHYPE,Liquid Staking,hyperliquid-l1,hyperliquid-l1,592055146.71,53120422.34,-9650301.27,9.85656,-1.603825,0.974709,2026-12-31T22:45:52Z
+2026-12-31,jito-liquid-staking,Jito Liquid Staking,Liquid Staking,solana,solana,578615292.78,7373408.9,-8389272.97,1.290768,-1.429167,0.952583,2026-12-31T22:45:52Z
+2026-12-31,stakewise-v3,StakeWise V3,Liquid Staking,multi-chain,ethereum|xdai,556811747.68,10709740.15,16123354.89,1.961124,2.982005,0.916687,2026-12-31T22:45:52Z
+2026-12-31,jupiter-perpetual-exchange,Jupiter Perpetual Exchange,Derivatives,solana,solana,549394842.9,3274535.42,-3797944.85,0.5996,-0.68655,0.904477,2026-12-31T22:45:52Z
+2026-12-31,binance-staked-sol,Binance Staked SOL,Liquid Staking,solana,solana,522694924.31,5408173.55,7780636.15,1.045489,1.511055,0.86052,2026-12-31T22:45:52Z
+2026-12-31,kraken-bitcoin,Kraken Bitcoin,Bridge,bitcoin,bitcoin,513546573.33,-85784409.17,-85767605.32,-14.313361,-14.310959,0.845459,2026-12-31T22:45:52Z
+2026-12-31,lighter-bridge,Lighter Bridge,Bridge,multi-chain,ethereum|arbitrum,502383975.26,-9642153.84,-15754609.66,-1.883137,-3.040617,0.827082,2026-12-31T22:45:52Z
+2026-12-31,rocketswap-anubis-v2,RocketSwap Anubis V2,Dexs,anubis,anubis,470205197.8,1260741.92,14445831.86,0.268847,3.169618,0.774106,2026-12-31T22:45:52Z
+2026-12-31,nonce-capital,Nonce Capital,Risk Curators,multi-chain,optimism|ethereum,468848552.45,7381140.64,17362180.39,1.599493,3.84556,0.771872,2026-12-31T22:45:52Z
+2026-12-31,pendle-v2,Pendle V2,Yield,multi-chain,ethereum|x-layer|monad|arbitrum|hyperliquid-l1|binance|base|plasma|sonic|mantle|robinhood-chain|avalanche|berachain|optimism,461089024.64,-8479341.66,8323895.15,-1.805774,1.838458,0.759098,2026-12-31T22:45:52Z
+2026-12-31,aster-bridge,Aster Bridge,Bridge,multi-chain,binance|ethereum|arbitrum|solana|scroll,451931199.25,-4222814.63,-337609.45,-0.925743,-0.074648,0.744021,2026-12-31T22:45:52Z
+2026-12-31,merlins-seal,Merlins Seal,Bridge,multi-chain,bitcoin|ethereum|arbitrum|zkfair,448429138.42,-1180912.24,-561460.16,-0.262653,-0.125049,0.738255,2026-12-31T22:45:52Z
+2026-12-31,defi-saver-asset-management,Defi Saver Asset Management,CDP Manager,multi-chain,ethereum|arbitrum|optimism|base,447896898.66,7630803.83,12137383.88,1.733225,2.78534,0.737379,2026-12-31T22:45:52Z
+2026-12-31,pancake-amm-v3,Pancake AMM V3,Dexs,multi-chain,binance|ethereum|base|robinhood-chain|solana|arbitrum|monad|zksync-era|linea|op-bnb|polygon-zkevm,447380972.98,2513092.55,-88899179.54,0.564908,-16.577003,0.73653,2026-12-31T22:45:52Z
+2026-12-31,lista-liquid-staking,Lista Liquid Staking,Liquid Staking,binance,binance,439810662.3,4759266.8,775206.92,1.093955,0.17657,0.724067,2026-12-31T22:45:52Z
+2026-12-31,kelp,Kelp,Liquid Restaking,ethereum,ethereum,434241655.26,8226645.53,7433123.44,1.931069,1.741559,0.714898,2026-12-31T22:45:52Z
+2026-12-31,huma,Huma,RWA,multi-chain,solana|ethereum|stellar|monad,419304697.59,1571166.84,12613033.88,0.376117,3.101375,0.690307,2026-12-31T22:45:52Z
+2026-12-31,liquid-collective,Liquid Collective,Liquid Staking,ethereum,ethereum,383192829.83,6601037.75,13739085.44,1.752836,3.718757,0.630856,2026-12-31T22:45:52Z
+2026-12-31,tornado-cash,Tornado Cash,Privacy,multi-chain,ethereum|binance|arbitrum|xdai|avalanche|polygon|optimism|ethereumclassic,360397288.59,5640237.5,6851517.82,1.589887,1.937944,0.593327,2026-12-31T22:45:52Z
+2026-12-31,robinhood-chain-bridge,Robinhood Chain Bridge,Canonical Bridge,ethereum,ethereum,357982224.37,6223339.75,-5268508.78,1.769206,-1.450378,0.589351,2026-12-31T22:45:52Z
+2026-12-31,meth-protocol,mETH Protocol,Liquid Staking,ethereum,ethereum,356063266.95,7841758.42,11122882.74,2.251945,3.224581,0.586192,2026-12-31T22:45:52Z
+2026-12-31,ethena-usdtb,Ethena USDtb,RWA,multi-chain,ethereum|solana,337684933.74,2320522.51,1657983.36,0.691941,0.493408,0.555936,2026-12-31T22:45:52Z
+2026-12-31,etherfi-borrowing-market,EtherFi Borrowing Market,Lending,multi-chain,optimism|scroll,337182783.72,7189238.81,16656300.48,2.1786,5.196544,0.555109,2026-12-31T22:45:52Z
+2026-12-31,coinbase-wrapped-staked-eth,Coinbase Wrapped Staked ETH,Liquid Staking,ethereum,ethereum,314370892.07,5717243.77,12269822.38,1.852317,4.061496,0.517553,2026-12-31T22:45:52Z
+2026-12-31,function-fbtc,Function FBTC,Bridge,bitcoin,bitcoin,310644177.68,6330757.71,3595234.31,2.080341,1.170899,0.511418,2026-12-31T22:45:52Z
+2026-12-31,polymarket-international,Polymarket International,Prediction Market,polygon,polygon,306846997.72,896786.43,8881442.58,0.293115,2.980694,0.505167,2026-12-31T22:45:52Z
+2026-12-31,galaxy-curation,Galaxy Curation,Risk Curators,multi-chain,stable|arc|ethereum|solana|base|robinhood-chain,305639772.48,658042.96,-2651564.12,0.215765,-0.860084,0.503179,2026-12-31T22:45:52Z
+2026-12-31,mantle-bridge,Mantle Bridge,Canonical Bridge,ethereum,ethereum,305326906.01,5946249.89,7605632.01,1.986184,2.554615,0.502664,2026-12-31T22:45:52Z
+2026-12-31,convex-finance,Convex Finance,Yield,multi-chain,ethereum|fraxtal|arbitrum|polygon,299248334.65,-1466188.95,-7523506.25,-0.487568,-2.452476,0.492657,2026-12-31T22:45:52Z
+2026-12-31,m0,M0,Stablecoin Issuer,ethereum,ethereum,287888870.81,-3553881.62,-5562787.37,-1.21941,-1.89564,0.473956,2026-12-31T22:45:52Z
+2026-12-31,solvbtc,SolvBTC,Bridge,multi-chain,bitcoin|binance|ethereum|solana|base|arbitrum|x-layer|mantle|polygon|merlin|avalanche|bob,286207107.09,5945264.65,4846469.58,2.121325,1.722512,0.471187,2026-12-31T22:45:52Z
+2026-12-31,jupiter-staked-sol,Jupiter Staked SOL,Liquid Staking,solana,solana,285981738.35,3876962.26,-2655244.31,1.374299,-0.919925,0.470816,2026-12-31T22:45:52Z
+2026-12-31,cian-yield-layer,CIAN Yield Layer,Yield Aggregator,multi-chain,mantle|ethereum|arbitrum|optimism|base|binance|scroll,285945710.29,1696131.5,12524402.93,0.596705,4.580624,0.470757,2026-12-31T22:45:52Z
+2026-12-31,etherfi-cash-liquid,EtherFi Cash Liquid,Crypto Card Issuer,multi-chain,optimism|scroll,269621229.4,5990649.49,33573925.69,2.272365,14.223389,0.443881,2026-12-31T22:45:52Z
+2026-12-31,re,Re,RWA,multi-chain,ethereum|base|arbitrum|avalanche,260184263.27,10477101.52,348890.37,4.195755,0.134274,0.428345,2026-12-31T22:45:52Z
+2026-12-31,ether.fi-liquid,ether.fi Liquid,Onchain Capital Allocator,ethereum,ethereum,246725705.17,4494392.55,7332986.98,1.855414,3.063162,0.406188,2026-12-31T22:45:52Z
+2026-12-31,hyperlend-pooled,HyperLend Pooled,Lending,multi-chain,hyperliquid-l1|elysium-kinetiq,241507577.45,17200773.96,-1299771.01,7.668414,-0.53531,0.397597,2026-12-31T22:45:52Z
+2026-12-31,bittensor-dtao,Bittensor dTAO,Dexs,bittensor,bittensor,239307801.05,4977780.0,-18597944.39,2.12426,-7.21114,0.393976,2026-12-31T22:45:52Z
+2026-12-31,sunswap-v2,SUNSwap V2,Dexs,tron,tron,234865909.27,246113.68,2518746.52,0.104899,1.084044,0.386663,2026-12-31T22:45:52Z
+2026-12-31,obex,Obex,Onchain Capital Allocator,ethereum,ethereum,229543600.83,26139.96,180408.53,0.011389,0.078656,0.377901,2026-12-31T22:45:52Z
+2026-12-31,figure-markets-exchange,Figure Markets Exchange,OTC Marketplace,provenance,provenance,215862814.94,35379852.84,9799334.16,19.602877,4.755493,0.355378,2026-12-31T22:45:52Z
+2026-12-31,pumpswap,PumpSwap,Dexs,solana,solana,211859949.47,-3001405.72,-7207075.35,-1.396903,-3.289895,0.348788,2026-12-31T22:45:52Z
+2026-12-31,aave-horizon-rwa,Aave Horizon RWA,Lending,ethereum,ethereum,211373572.4,117760.45,-1099201.83,0.055743,-0.517338,0.347987,2026-12-31T22:45:52Z
+2026-12-31,bitfi-basis,BitFi Basis,Basis Trading,multi-chain,binance|pharos|ethereum|base|solana|bitlayer|hemi|core,209925510.2,3767066.46,3819934.36,1.827268,1.853387,0.345603,2026-12-31T22:45:52Z
